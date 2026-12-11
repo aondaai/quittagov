@@ -5,6 +5,7 @@ services:
     branch: main
     buildCommand: npm run build
     staticPublishPath: dist
+    renderSubdomainPolicy: disabled
     envVars:
       - key: SKIP_INSTALL_DEPS
         value: 'true'
@@ -24,6 +25,18 @@ services:
       - path: /*
         name: X-Frame-Options
         value: DENY
-      - path: /*
+      - path: /index
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /index.html
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /privacidade
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /privacidade/
+        name: X-Robots-Tag
+        value: noindex, nofollow
+      - path: /404.html
         name: X-Robots-Tag
         value: noindex, nofollow
