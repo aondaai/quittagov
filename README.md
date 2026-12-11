@@ -9,9 +9,10 @@ Requer Python 3 e Node.js 22 ou posterior. O projeto não tem dependências de e
 ```sh
 npm run dev
 npm test
+npm run build
 ```
 
-A prévia usa [http://127.0.0.1:4173/](http://127.0.0.1:4173/). O servidor local simples serve a página 404 própria em `/404.html`. Na Vercel, esse arquivo é usado para rotas inexistentes.
+A prévia local usa a porta `4173`. O build recria `dist/` com os arquivos públicos listados em `scripts/build.js`, incluindo a página `/404.html` e as licenças das fontes. Para servir a versão de publicação localmente, use `python3 -m http.server 4173 --bind 127.0.0.1 --directory dist`. [Prévia local](http://127.0.0.1:4173/)
 
 ## Referências e ativos
 
@@ -21,11 +22,12 @@ A prévia usa [http://127.0.0.1:4173/](http://127.0.0.1:4173/). O servidor local
 
 ## Conversão e privacidade
 
-O CTA leva ao [formulário institucional da Quitta](https://quitta.ai/contato/). A página orienta os gestores a enviar somente dados institucionais e identifica o destino externo. Esta versão não tem endpoint, variáveis de ambiente, analytics nem transmissão de valores dos simuladores. Para ativar captação própria, confirmar o destino e o responsável pelo tratamento, revisar o aviso e integrar a validação, a proteção antispam e a confirmação real do recebimento.
+O CTA leva ao formulário institucional da Quitta. A página orienta os gestores a enviar somente dados institucionais e identifica o destino externo. A aplicação funciona sem endpoint, credenciais, variáveis de aplicação ou analytics. Os valores dos simuladores ficam no navegador. Para ativar captação própria, confirme o destino e o responsável pelo tratamento, revise o aviso e integre a validação, a proteção antispam e a confirmação real do recebimento. [Formulário institucional da Quitta](https://quitta.ai/contato/)
 
-## Prévia e publicação na Vercel
+## Prévia e publicação no Render
 
-1. A partir do repositório `aondaai/quittagov`, importe o projeto na Vercel com o preset **Other** e o diretório raiz do repositório. Desative o comando de build. A raiz contém os arquivos estáticos.
-2. Valide a prévia atribuída pela Vercel, incluindo a página 404, os cabeçalhos em `vercel.json`, a navegação e o destino do contato. A prévia tem `noindex` no HTML e no cabeçalho HTTP. Se o JSON-LD da home for alterado, atualize o hash correspondente na CSP.
-3. Após a validação institucional do conteúdo, do atendimento e dos ativos públicos, adicione `quitta.org` como domínio principal e configure o redirecionamento de `www.quitta.org` para `quitta.org`. Use os registros DNS fornecidos pelo painel da Vercel e confirme HTTPS em ambos.
-4. Quando a indexação for aprovada, libere somente a página institucional de produção. Remova nela a meta `noindex` e restrinja o cabeçalho de bloqueio ao ambiente de prévia e às demais páginas que precisam dele. Confira o canonical, o sitemap e a imagem de compartilhamento no domínio final.
+O **Static Site** usa a branch `main` de `aondaai/quittagov`, com build `npm run build` e diretório de publicação `dist`. A variável de build `SKIP_INSTALL_DEPS=true` pula a instalação automática porque o projeto não tem dependências. O `render.yaml` registra esses campos e os cabeçalhos. O arquivo também pode ser usado como Blueprint se for preciso replicar o serviço em outro workspace. [Referência de Blueprints](https://render.com/docs/blueprint-spec)
+
+1. Use a URL `onrender.com` atribuída ao serviço para conferir a navegação, `/404.html`, o destino do contato e os cabeçalhos de segurança. A prévia tem `noindex` no HTML e no cabeçalho `X-Robots-Tag`. Se o JSON-LD da home for alterado, atualize o hash da CSP no Render e no `render.yaml`.
+2. Após a validação institucional do conteúdo, do atendimento e dos ativos públicos, adicione `quitta.org` em **Settings → Custom Domains**. Ao adicionar o domínio raiz, o Render associa `www.quitta.org` e redireciona para `quitta.org`. Use os registros DNS fornecidos pelo painel, preserve os registros de e-mail e confirme HTTPS em ambos. [Domínios personalizados no Render](https://render.com/docs/custom-domains)
+3. Quando a indexação for aprovada, remova a meta `noindex` da home de produção e ajuste a regra `X-Robots-Tag` para manter o bloqueio nos ambientes e nas páginas que devem ficar fora do índice. Confira o canonical, o sitemap e a imagem de compartilhamento no domínio final.

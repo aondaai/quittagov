@@ -1,0 +1,29 @@
+services:
+  - type: web
+    runtime: static
+    name: quitta-gov
+    branch: main
+    buildCommand: npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: 'true'
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: >-
+          default-src 'self'; script-src 'self' 'sha256-6+YjEL8eevejftfREd2/wNdwOjahrlrCTBEO2n8xMNI=';
+          style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none';
+          base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
