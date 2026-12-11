@@ -1,0 +1,54 @@
+@font-face {
+  font-family: Gloock;
+  src: url("/assets/fonts/gloock-latin-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit;
+  src: url("/assets/fonts/outfit-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/geist-mono-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --tinta: #0b1f16;
+  --tinta-2: #10291d;
+  --cedula: #166534;
+  --cedula-escura: #0f3d22;
+  --quitado: #a3e635;
+  --quitado-hover: #b4f04a;
+  --recibo: #f4f7f4;
+  --branco: #fff;
+  --sombra: #9db3a5;
+  --cinza-verde: #5b6b61;
+  --verde-claro: #cfe0d4;
+  --border-field: #5f8474;
+  --hair: #d7e1d8;
+  --hair-dark: #385347;
+  --paper-grid: rgb(11 31 22 / 4%);
+  --font-title: Gloock, Georgia, serif;
+  --font-body: Outfit, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --container: 1180px;
+  --gutter: 28px;
+  --section: clamp(60px, 8vw, 96px);
+  --panel-shadow: 0 24px 60px -28px rgb(11 31 22 / 38%);
+}
+
+@media (max-width: 520px) {
+  :root {
+    --gutter: 20px;
+  }
+}
