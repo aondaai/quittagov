@@ -17,6 +17,7 @@ const publicFiles = [
   'assets/favicon.svg',
   'assets/icon-180.png',
   'assets/og-quitta-gov.png',
+  'assets/cartilha-tcesp.webp',
   'assets/q-mark.svg',
   'assets/fonts/OFL-Geist-Mono.txt',
   'assets/fonts/OFL-Gloock.txt',
