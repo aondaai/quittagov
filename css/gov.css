@@ -723,6 +723,58 @@ table {
   border-top: 1px solid var(--hair);
   padding-top: 13px;
 }
+.securitization {
+  background: var(--recibo);
+}
+.securitization-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 25px clamp(24px, 5vw, 68px);
+}
+.securitization-grid .sec-head {
+  margin-bottom: 0;
+}
+.securitization-grid .sec-head > .securitization-call {
+  color: var(--tinta);
+  font-weight: 600;
+}
+.securitization-grid .q-btn {
+  margin-top: 14px;
+}
+.securitization-scope {
+  min-width: 0;
+  padding: clamp(18px, 3.5vw, 34px);
+  border: 1px solid var(--hair-dark);
+  border-radius: 9px;
+}
+.securitization-scope p {
+  margin-top: 7px;
+  color: var(--verde-claro);
+}
+.securitization-scope ul {
+  margin: 13px 0 0;
+  padding-inline-start: 20px;
+}
+.securitization-scope li {
+  padding-block: 7px;
+  color: var(--verde-claro);
+}
+.securitization-scope li + li {
+  border-top: 1px solid var(--hair-dark);
+}
+.securitization-scope li::marker {
+  color: var(--quitado);
+}
+.securitization-foot {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hair);
+  color: var(--cinza-verde);
+}
+.securitization-foot .text-links {
+  margin-top: 7px;
+}
 .diagnostic-grid,
 .faq-grid {
   display: grid;
@@ -808,6 +860,7 @@ table {
   .rating-grid,
   .delivery-grid,
   .sim-grid,
+  .securitization-grid,
   .diagnostic-grid,
   .faq-grid,
   .timeline {
