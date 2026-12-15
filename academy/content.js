@@ -1,3 +1,6 @@
+import { ajustePerdas } from './ajuste-perdas.js';
+import { guiaCartilhaTcesp } from './cartilha-tcesp.js';
+
 const cartilhaTcesp =
   'https://www.tce.sp.gov.br/publicacoes/classificacao-creditos-divida-ativa-gestao-eficiente-cobranca-e-securitizacao';
 const codigoTributario =
@@ -79,7 +82,7 @@ export const articles = [
         note: 'Capítulos 1 e 8. Gestão da carteira e inscrição qualificada.',
       },
     ],
-    related: ['classificacao-divida-ativa', 'cobranca-seletiva-divida-ativa'],
+    related: ['classificacao-divida-ativa', 'cobranca-seletiva-divida-ativa', 'cartilha-divida-ativa-tcesp'],
   },
   {
     slug: 'classificacao-divida-ativa',
@@ -123,6 +126,7 @@ export const articles = [
         html: `
           <p>O ajuste para perdas reduz o valor contábil líquido da dívida ativa para representar a expectativa de recebimento. O Manual de Contabilidade Aplicada ao Setor Público (MCASP) prevê que o ente escolha uma metodologia adequada à sua carteira e divulgue a metodologia e as premissas em notas explicativas.</p>
           <p>Uma forma de estimar perdas é acompanhar grupos de créditos já inscritos em uma mesma data-base e medir quanto do saldo inicial foi recebido em um horizonte definido. Use critérios consistentes para a composição do saldo inicial e dos recebimentos. Desconte estornos, exclua os recebimentos de inscrições feitas depois da data-base e trate cancelamentos como movimento distinto de entrada de caixa. A classe de cobrança e o percentual contábil respondem a perguntas diferentes. A primeira orienta o trabalho na carteira. O segundo estima a parcela do ativo sujeita a perda.</p>
+          <p>Veja como aplicar esse histórico à carteira atual e preparar a nota explicativa no <a href="/academy/ajuste-perdas-divida-ativa/">guia de ajuste para perdas da dívida ativa</a>.</p>
         `,
       },
       {
@@ -146,7 +150,7 @@ export const articles = [
         note: '11ª edição, Parte III, seção 5.2.5. Ajuste para perdas da dívida ativa.',
       },
     ],
-    related: ['divida-ativa-municipal', 'cobranca-seletiva-divida-ativa'],
+    related: ['ajuste-perdas-divida-ativa', 'cobranca-seletiva-divida-ativa', 'cartilha-divida-ativa-tcesp'],
   },
   {
     slug: 'cobranca-seletiva-divida-ativa',
@@ -212,6 +216,8 @@ export const articles = [
         note: 'Capítulos 8, 9, 11 e 12. Cobrança por classe, segmentação, negociação e execução.',
       },
     ],
-    related: ['classificacao-divida-ativa', 'divida-ativa-municipal'],
+    related: ['classificacao-divida-ativa', 'divida-ativa-municipal', 'cartilha-divida-ativa-tcesp'],
   },
+  ajustePerdas,
+  guiaCartilhaTcesp,
 ];

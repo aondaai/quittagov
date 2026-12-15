@@ -202,7 +202,8 @@
   font: 600 0.73rem/1.45 var(--font-mono);
 }
 
-.academy-meta span + span::before {
+.academy-meta span + span::before,
+.academy-meta span + time::before {
   margin-inline-end: 11px;
   content: "·";
 }

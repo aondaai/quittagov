@@ -3,12 +3,14 @@ import { articles } from '../academy/content.js';
 export const siteUrl = 'https://quitta.org';
 
 const academyPath = '/academy/';
+const diagnosisPath = '/diagnostico-divida-ativa-municipal/';
 const academyUrl = `${siteUrl}${academyPath}`;
 const organizationId = `${siteUrl}/#organizacao`;
 const imageUrl = `${siteUrl}/assets/og-quitta-gov.png`;
 const tcespUrl = 'https://www.tce.sp.gov.br/publicacoes/classificacao-creditos-divida-ativa-gestao-eficiente-cobranca-e-securitizacao';
 const hubTitle = 'Academy | Gestão da dívida ativa municipal | Quitta Gov';
-const hubDescription = 'Guias da Quitta Gov para Fazenda, Procuradoria e Controladoria sobre dívida ativa municipal, classificação por recuperabilidade e cobrança seletiva.';
+const hubDescription = 'Guias da Quitta Gov sobre dívida ativa municipal, classificação por recuperabilidade, ajuste para perdas, cobrança seletiva e cartilha do TCESP.';
+const publicationDate = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' });
 
 function escapeHtml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -87,10 +89,10 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
         <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
           <a href="/#solucoes">Como ajudamos</a>
           <a href="/#metodologia">Metodologia</a>
-          <a href="/#diagnostico">Diagnóstico</a>
+          <a href="${diagnosisPath}">Diagnóstico</a>
           <a class="academy-nav-link" href="${academyPath}" aria-current="${isArticle ? 'true' : 'page'}">Academy</a>
         </nav>
-        <a class="q-btn q-btn-small q-btn-nav" href="/#diagnostico">Falar com a Quitta <span aria-hidden="true">↗</span></a>
+        <a class="q-btn q-btn-small q-btn-nav" href="${diagnosisPath}">Falar com a Quitta <span aria-hidden="true">↗</span></a>
       </div>
     </header>
     <main id="main" tabindex="-1">
@@ -117,7 +119,7 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
         <nav aria-label="Navegação do rodapé">
           <a href="/">Início</a>
           <a href="${academyPath}">Academy</a>
-          <a href="/#diagnostico">Diagnóstico</a>
+          <a href="${diagnosisPath}">Diagnóstico</a>
           <a href="/privacidade/">Privacidade</a>
         </nav>
         <p class="footer-note">Quitta Gov. Iniciativa privada independente.</p>
@@ -142,7 +144,7 @@ const hubContent = `<section class="academy-hero dark-section" aria-labelledby="
           <div>
             <p class="q-eyebrow"><span aria-hidden="true"></span>Quitta Gov Academy</p>
             <h1 id="academy-title">Dívida ativa municipal, <em>na prática.</em></h1>
-            <p class="academy-lead">Guias para equipes de Fazenda, Procuradoria e Controladoria organizarem a carteira, estimarem a recuperabilidade e priorizarem a cobrança.</p>
+            <p class="academy-lead">Guias para Fazenda, Procuradoria, Contabilidade e Controladoria organizarem a carteira, estimarem perdas e priorizarem a cobrança.</p>
             <a class="q-btn q-btn-lime" href="#guias">Explorar os guias <span aria-hidden="true">↓</span></a>
           </div>
           <div class="academy-reference">
@@ -151,7 +153,8 @@ const hubContent = `<section class="academy-hero dark-section" aria-labelledby="
               <p class="academy-meta">Fonte oficial</p>
               <h2>Cartilha do TCESP</h2>
               <p>Orientações aos municípios sobre classificação de créditos, cobrança e securitização.</p>
-              <a class="q-link" href="${tcespUrl}">Ver publicação <span aria-hidden="true">↗</span></a>
+              <a class="q-link" href="${articlePath('cartilha-divida-ativa-tcesp')}">Ler o guia de aplicação <span aria-hidden="true">↗</span></a>
+              <a class="q-link" href="${tcespUrl}">Ver publicação oficial <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -173,7 +176,7 @@ const hubContent = `<section class="academy-hero dark-section" aria-labelledby="
             <h2 id="academy-contact-title">Por onde seu município pode começar?</h2>
             <p>A Quitta Gov oferece um diagnóstico preliminar da gestão da carteira municipal.</p>
           </div>
-          <a class="q-btn q-btn-primary" href="/#diagnostico">Conhecer o diagnóstico <span aria-hidden="true">↗</span></a>
+          <a class="q-btn q-btn-primary" href="${diagnosisPath}">Conhecer o diagnóstico <span aria-hidden="true">↗</span></a>
         </div>
       </section>`;
 
@@ -207,16 +210,19 @@ const hub = {
 };
 
 function articlePage(article) {
-  const { slug, title, description, category, readTime, summary, sections, sources, related } = article;
+  const { slug, title, description, category, readTime, publishedOn, summary, sections, sources, related } = article;
   const path = articlePath(slug);
   const url = `${siteUrl}${path}`;
+  const publishedTime = publishedOn
+    ? `<time datetime="${publishedOn}">${publicationDate.format(new Date(publishedOn))}</time>`
+    : '';
   const content = `<article aria-labelledby="guia-title">
         <header class="academy-article-hero">
           <div class="wrap academy-article-heading">
             <p class="q-eyebrow"><span aria-hidden="true"></span>${escapeHtml(category)}</p>
             <h1 id="guia-title">${escapeHtml(title)}</h1>
             <p class="academy-article-summary">${escapeHtml(summary)}</p>
-            <p class="academy-meta"><span>Por Quitta Gov</span><span>${readTime} min de leitura</span></p>
+            <p class="academy-meta"><span>Por Quitta Gov</span><span>${readTime} min de leitura</span>${publishedTime}</p>
           </div>
         </header>
         <div class="wrap academy-reading-grid">
@@ -277,6 +283,7 @@ function articlePage(article) {
           description,
           inLanguage: 'pt-BR',
           articleSection: category,
+          datePublished: publishedOn,
           author: { '@id': organizationId },
           publisher: { '@id': organizationId },
           citation: sources.map(({ url: sourceUrl }) => sourceUrl),

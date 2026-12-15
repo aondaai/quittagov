@@ -16,7 +16,7 @@ A prévia local usa a porta `4173`. O comando `npm run dev` gera `dist/` e serve
 
 ## Academy
 
-O conteúdo de `/academy/` está em `academy/content.js`. O build gera a página de entrada, uma URL por guia e o sitemap a partir da mesma lista. Ao adicionar um guia, use um slug estável, uma resposta inicial, um exemplo próprio, fontes primárias e links para as leituras relacionadas. [Prévia da Academy](http://127.0.0.1:4173/academy/)
+`academy/content.js` reúne os guias publicados. O build gera a página de entrada, uma URL por guia e as entradas correspondentes do sitemap. Ao adicionar um guia, use um slug estável, uma resposta inicial, um exemplo próprio, fontes primárias e links para as leituras relacionadas. [Prévia da Academy](http://127.0.0.1:4173/academy/)
 
 ## Referências e ativos
 
@@ -26,7 +26,7 @@ O conteúdo de `/academy/` está em `academy/content.js`. O build gera a página
 
 ## Conversão e privacidade
 
-O CTA leva ao formulário institucional da Quitta. A página orienta os gestores a enviar somente dados institucionais e identifica o destino externo. A aplicação funciona sem endpoint, credenciais, variáveis de aplicação ou analytics. Os valores dos simuladores ficam no navegador. Para ativar captação própria, confirme o destino e o responsável pelo tratamento, revise o aviso e integre a validação, a proteção antispam e a confirmação real do recebimento. [Formulário institucional da Quitta](https://quitta.ai/contato/)
+O CTA municipal leva a uma página própria que prepara no navegador um e-mail para o endereço publicado pela Quitta. O gestor pode abrir a mensagem no aplicativo de e-mail ou copiar o texto para o webmail. O aplicativo do gestor realiza o envio. As informações preenchidas e os valores dos simuladores ficam no navegador até uma ação explícita do gestor. [Diagnóstico municipal](https://quitta.org/diagnostico-divida-ativa-municipal/) · [Contato público da Quitta](https://quitta.ai/contato/)
 
 ## Prévia e publicação no Render
 
@@ -34,7 +34,7 @@ O **Static Site** usa a branch `main` de `aondaai/quittagov`, com build `npm run
 
 1. Use o domínio principal para conferir a navegação, a página 404, o botão de diagnóstico e os cabeçalhos. O endereço `onrender.com` está desativado para que a home pública tenha um único endereço. Se o JSON-LD da home mudar, atualize o hash da CSP no Render e no `render.yaml`. [Quitta Gov](https://quitta.org/)
 2. Em **Settings → Custom Domains**, `quitta.org` é o domínio principal e `www.quitta.org` redireciona para ele. [Domínios personalizados no Render](https://render.com/docs/custom-domains)
-3. A home e as páginas da Academy permitem indexação. O sitemap lista suas URLs canônicas com barra final. Privacidade e 404 mantêm `noindex`. [Sitemap](https://quitta.org/sitemap.xml)
+3. A home, a página de diagnóstico e as páginas da Academy permitem indexação. O sitemap lista suas URLs canônicas com barra final. Privacidade e 404 têm `noindex`. [Sitemap](https://quitta.org/sitemap.xml)
 4. Após a publicação, confira se o sitemap atualizado e as URLs novas respondem com HTTP 200. Na propriedade de prefixo `https://quitta.org/`, confira o sitemap e use a Inspeção de URL para solicitar a indexação das páginas novas ou atualizadas. Mantenha as metatags de verificação do Google e do Bing na home. [Google Search Console](https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fquitta.org%2F) · [Bing Webmaster Tools](https://www.bing.com/webmasters/)
 5. Acompanhe indexação, impressões, cliques e consultas com filtro de página `/academy/`. Confira a inclusão do site nos recursos generativos da Busca nas configurações da propriedade e acompanhe o relatório de desempenho de IA generativa quando estiver disponível. [Controle de recursos generativos](https://support.google.com/webmasters/answer/16908024?hl=pt-BR) · [Relatório de desempenho de IA](https://support.google.com/webmasters/answer/16984139?hl=pt-BR)
 6. Para avisar os buscadores participantes de alterações, mantenha o arquivo público da chave IndexNow na raiz e envie as URLs canônicas adicionadas, atualizadas ou removidas em um `POST` para `https://api.indexnow.org/indexnow`, com `host`, `key` e `urlList`. Confira a publicação antes do envio. [Chave pública](https://quitta.org/d839b8d48b581e602f741499eae64435.txt) · [Documentação do IndexNow](https://www.indexnow.org/documentation)

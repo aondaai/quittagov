@@ -7,13 +7,16 @@ const publicFiles = [
   'index.html',
   '404.html',
   'privacidade/index.html',
+  'diagnostico-divida-ativa-municipal/index.html',
   'robots.txt',
   'd839b8d48b581e602f741499eae64435.txt',
   'css/academy.css',
   'css/components.css',
+  'css/diagnostico.css',
   'css/gov.css',
   'css/tokens.css',
   'js/main.js',
+  'js/diagnostico.js',
   'js/rating.js',
   'js/simulator.js',
   'assets/favicon.svg',
@@ -42,7 +45,7 @@ for (const { path, html } of academyPages) {
   await writeFile(new URL('index.html', directory), html);
 }
 
-const sitemapEntries = ['/', ...academyPages.map(({ path }) => path)]
+const sitemapEntries = ['/', '/diagnostico-divida-ativa-municipal/', ...academyPages.map(({ path }) => path)]
   .map((path) => `  <url><loc>${new URL(path, siteUrl)}</loc></url>`)
   .join('\n');
 await writeFile(new URL('sitemap.xml', dist), `<?xml version="1.0" encoding="UTF-8"?>

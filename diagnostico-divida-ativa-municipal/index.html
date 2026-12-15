@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F4F7F4" />
+    <title>Diagnóstico da dívida ativa municipal | Quitta Gov</title>
+    <meta
+      name="description"
+      content="Solicite um diagnóstico da dívida ativa da sua prefeitura. Defina prioridades para conciliar a carteira, estimar perdas e organizar a cobrança municipal."
+    />
+    <link rel="canonical" href="https://quitta.org/diagnostico-divida-ativa-municipal/" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/icon-180.png" />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/diagnostico.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Quitta Gov" />
+    <meta property="og:url" content="https://quitta.org/diagnostico-divida-ativa-municipal/" />
+    <meta property="og:title" content="Diagnóstico da dívida ativa municipal | Quitta Gov" />
+    <meta
+      property="og:description"
+      content="Solicite um diagnóstico da dívida ativa da sua prefeitura e defina prioridades para organizar a carteira e a cobrança."
+    />
+    <meta property="og:image" content="https://quitta.org/assets/og-quitta-gov.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Quitta Gov, assessoria para a dívida ativa municipal" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/diagnostico.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="wrap nav-in">
+        <a class="logo" href="/" aria-label="Quitta Gov, início">
+          <svg class="mark" width="30" height="26" aria-hidden="true" focusable="false">
+            <use href="/assets/q-mark.svg#q-mark" />
+          </svg>
+          <span class="wordmark">quitta<span class="dot">.</span></span><span class="gov-tag">Gov</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="/#solucoes">Como ajudamos</a>
+          <a href="/#metodologia">Metodologia</a>
+          <a href="/diagnostico-divida-ativa-municipal/" aria-current="page">Diagnóstico</a>
+          <a href="/academy/">Academy</a>
+        </nav>
+        <a class="q-btn q-btn-small q-btn-nav" href="#solicitar">Solicitar diagnóstico <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="diagnostico-breadcrumb-band">
+        <nav class="wrap diagnostico-breadcrumb" aria-label="Caminho da página">
+          <ol>
+            <li><a href="/">Quitta Gov</a></li>
+            <li><span aria-current="page">Diagnóstico</span></li>
+          </ol>
+        </nav>
+      </div>
+      <section class="diagnostico-hero" aria-labelledby="diagnostico-titulo">
+        <div class="wrap diagnostico-grid">
+          <div class="diagnostico-intro">
+            <p class="q-eyebrow"><span aria-hidden="true"></span>Para equipes municipais</p>
+            <h1 id="diagnostico-titulo">Diagnóstico da <em>dívida ativa municipal</em></h1>
+            <p class="diagnostico-lead">
+              Converse com a Quitta Gov para identificar a primeira melhoria na
+              gestão da carteira da sua prefeitura. A conversa inicial parte de
+              indicadores públicos e informações institucionais.
+            </p>
+            <a class="q-link diagnostico-atalho" href="#solicitar">Solicitar diagnóstico <span aria-hidden="true">↓</span></a>
+            <section class="diagnostico-escopo" aria-labelledby="escopo-titulo">
+              <h2 id="escopo-titulo">O que podemos avaliar</h2>
+              <dl>
+                <div>
+                  <dt>Estoque e qualidade dos dados</dt>
+                  <dd>Conciliação dos saldos, dados de inscrição e histórico de recebimentos.</dd>
+                </div>
+                <div>
+                  <dt>Recuperabilidade e ajuste para perdas</dt>
+                  <dd>Critérios aplicados aos créditos e informações que sustentam a estimativa contábil.</dd>
+                </div>
+                <div>
+                  <dt>Prioridades de cobrança</dt>
+                  <dd>Filas de trabalho, medidas administrativas e encaminhamentos à Procuradoria.</dd>
+                </div>
+              </dl>
+            </section>
+          </div>
+          <section class="diagnostico-card" id="solicitar" aria-labelledby="solicitar-titulo">
+            <h2 id="solicitar-titulo">Solicitar diagnóstico</h2>
+            <p class="diagnostico-card-intro">
+              Conte qual equipe cuida da dívida ativa e qual tema a prefeitura gostaria de avaliar.
+            </p>
+            <form class="diagnostico-form" id="diagnostico-form" method="post" aria-describedby="diagnostico-orientacao" hidden>
+              <div class="diagnostico-form-localidade">
+                <div class="diagnostico-campo">
+                  <label for="municipio">Município</label>
+                  <input id="municipio" name="municipio" type="text" maxlength="100" pattern=".*\S.*" required />
+                </div>
+                <div class="diagnostico-campo">
+                  <label for="uf">UF</label>
+                  <select id="uf" name="uf" required>
+                    <option value="">Selecione</option>
+                    <option>AC</option>
+                    <option>AL</option>
+                    <option>AP</option>
+                    <option>AM</option>
+                    <option>BA</option>
+                    <option>CE</option>
+                    <option>DF</option>
+                    <option>ES</option>
+                    <option>GO</option>
+                    <option>MA</option>
+                    <option>MT</option>
+                    <option>MS</option>
+                    <option>MG</option>
+                    <option>PA</option>
+                    <option>PB</option>
+                    <option>PR</option>
+                    <option>PE</option>
+                    <option>PI</option>
+                    <option>RJ</option>
+                    <option>RN</option>
+                    <option>RS</option>
+                    <option>RO</option>
+                    <option>RR</option>
+                    <option>SC</option>
+                    <option>SP</option>
+                    <option>SE</option>
+                    <option>TO</option>
+                  </select>
+                </div>
+              </div>
+              <div class="diagnostico-campo">
+                <label for="area">Área</label>
+                <select id="area" name="area" required>
+                  <option value="">Selecione a área</option>
+                  <option>Fazenda ou Tributação</option>
+                  <option>Procuradoria</option>
+                  <option>Contabilidade</option>
+                  <option>Controladoria</option>
+                  <option>Gabinete</option>
+                  <option>Outra área municipal</option>
+                </select>
+              </div>
+              <div class="diagnostico-campo">
+                <label for="email">E-mail institucional</label>
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required />
+              </div>
+              <div class="diagnostico-campo">
+                <label for="prioridade">Prioridade <span class="microcopy">(opcional)</span></label>
+                <select id="prioridade" name="prioridade">
+                  <option value="">Selecione um tema</option>
+                  <option>Conciliação e qualidade dos dados</option>
+                  <option>Classificação por recuperabilidade</option>
+                  <option>Ajuste para perdas</option>
+                  <option>Organização da cobrança</option>
+                  <option>Preparação para securitização</option>
+                  <option>Definir a prioridade com a equipe</option>
+                </select>
+              </div>
+              <button type="submit" class="q-btn q-btn-primary">Preparar e-mail <span aria-hidden="true">↗</span></button>
+            </form>
+            <div class="diagnostico-preparado" id="diagnostico-preparado" hidden>
+              <div class="diagnostico-campo">
+                <label for="diagnostico-mensagem">Mensagem preparada</label>
+                <textarea id="diagnostico-mensagem" rows="7" readonly></textarea>
+              </div>
+              <p class="microcopy">Revise a mensagem e envie pelo seu aplicativo de e-mail ou copie para o webmail.</p>
+              <div class="diagnostico-acoes">
+                <a id="diagnostico-abrir-email" class="q-btn q-btn-primary" href="mailto:angelo@quitta.ai">Abrir aplicativo de e-mail</a>
+                <button id="diagnostico-copiar" class="q-btn diagnostico-btn-secundario" type="button">Copiar mensagem</button>
+              </div>
+            </div>
+            <p id="diagnostico-status" class="microcopy diagnostico-status" role="status"></p>
+            <div class="diagnostico-contato">
+              <p>
+                Você também pode escrever para <a id="diagnostico-email" href="mailto:angelo@quitta.ai?subject=Diagn%C3%B3stico%20da%20d%C3%ADvida%20ativa%20municipal">angelo@quitta.ai</a>.
+                Informe município, UF, área e e-mail institucional.
+              </p>
+              <p id="diagnostico-orientacao" class="microcopy">
+                Use apenas informações institucionais. Evite incluir CPF,
+                certidões de dívida ativa e outros dados de contribuintes.
+                <a href="/privacidade/">Privacidade</a>
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section class="section diagnostico-guias" aria-labelledby="guias-titulo">
+        <div class="wrap diagnostico-guias-in">
+          <div>
+            <h2 id="guias-titulo">Antes da conversa</h2>
+            <p>Confira os dados e documentos que ajudam a avaliar a carteira municipal.</p>
+          </div>
+          <ul>
+            <li><a class="q-link" href="/academy/cartilha-divida-ativa-tcesp/">Guia da cartilha de dívida ativa do TCESP <span aria-hidden="true">↗</span></a></li>
+            <li><a class="q-link" href="/academy/ajuste-perdas-divida-ativa/">Guia de ajuste para perdas da dívida ativa <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-in">
+        <div>
+          <a class="logo" href="/" aria-label="Quitta Gov, início">
+            <svg class="mark" width="30" height="26" aria-hidden="true" focusable="false">
+              <use href="/assets/q-mark.svg#q-mark" />
+            </svg>
+            <span class="wordmark">quitta<span class="dot">.</span></span><span class="gov-tag">Gov</span>
+          </a>
+          <p>Assessoria para a gestão da dívida ativa municipal.</p>
+        </div>
+        <nav aria-label="Navegação do rodapé">
+          <a href="/">Início</a>
+          <a href="/academy/">Academy</a>
+          <a href="/privacidade/">Privacidade</a>
+        </nav>
+        <p class="footer-note">Quitta Gov. Iniciativa privada independente.</p>
+      </div>
+    </footer>
+  </body>
+</html>
