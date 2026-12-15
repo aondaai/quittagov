@@ -8,6 +8,7 @@ const publicFiles = [
   '404.html',
   'privacidade/index.html',
   'robots.txt',
+  'd839b8d48b581e602f741499eae64435.txt',
   'css/academy.css',
   'css/components.css',
   'css/gov.css',
