@@ -1,4 +1,5 @@
-import { copyFile, mkdir, rm } from 'node:fs/promises';
+import { copyFile, mkdir, rm, writeFile } from 'node:fs/promises';
+import { academyPages, siteUrl } from './academy.js';
 
 const root = new URL('../', import.meta.url);
 const dist = new URL('dist/', root);
@@ -7,7 +8,7 @@ const publicFiles = [
   '404.html',
   'privacidade/index.html',
   'robots.txt',
-  'sitemap.xml',
+  'css/academy.css',
   'css/components.css',
   'css/gov.css',
   'css/tokens.css',
@@ -34,4 +35,19 @@ for (const file of publicFiles) {
   await copyFile(new URL(file, root), destination);
 }
 
-console.log(`${publicFiles.length} arquivos estáticos em dist/.`);
+for (const { path, html } of academyPages) {
+  const directory = new URL(path.slice(1), dist);
+  await mkdir(directory, { recursive: true });
+  await writeFile(new URL('index.html', directory), html);
+}
+
+const sitemapEntries = ['/', ...academyPages.map(({ path }) => path)]
+  .map((path) => `  <url><loc>${new URL(path, siteUrl)}</loc></url>`)
+  .join('\n');
+await writeFile(new URL('sitemap.xml', dist), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapEntries}
+</urlset>
+`);
+
+console.log(`${publicFiles.length + academyPages.length + 1} arquivos estáticos em dist/.`);

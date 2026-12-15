@@ -3,7 +3,7 @@ const toggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#site-nav');
 
 if (header && toggle && navigation) {
-  const compact = window.matchMedia('(max-width: 900px)');
+  const compact = window.matchMedia('(max-width: 1024px)');
 
   function setExpanded(expanded) {
     toggle.setAttribute('aria-expanded', String(expanded));

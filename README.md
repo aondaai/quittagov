@@ -12,7 +12,11 @@ npm test
 npm run build
 ```
 
-A prévia local usa a porta `4173`. O build recria `dist/` com os arquivos públicos listados em `scripts/build.js`, incluindo a página `/404.html` e as licenças das fontes. Para servir a versão de publicação localmente, use `python3 -m http.server 4173 --bind 127.0.0.1 --directory dist`. [Prévia local](http://127.0.0.1:4173/)
+A prévia local usa a porta `4173`. O comando `npm run dev` gera `dist/` e serve a versão de publicação. Rode `npm run build` depois de editar um arquivo para atualizar a prévia. [Prévia local](http://127.0.0.1:4173/)
+
+## Academy
+
+O conteúdo de `/academy/` está em `academy/content.js`. O build gera a página de entrada, uma URL por guia e o sitemap a partir da mesma lista. Ao adicionar um guia, use um slug estável, uma resposta inicial, um exemplo próprio, fontes primárias e links para as leituras relacionadas. [Prévia da Academy](http://127.0.0.1:4173/academy/)
 
 ## Referências e ativos
 
@@ -30,4 +34,6 @@ O **Static Site** usa a branch `main` de `aondaai/quittagov`, com build `npm run
 
 1. Use o domínio principal para conferir a navegação, a página 404, o botão de diagnóstico e os cabeçalhos. O endereço `onrender.com` está desativado para que a home pública tenha um único endereço. Se o JSON-LD da home mudar, atualize o hash da CSP no Render e no `render.yaml`. [Quitta Gov](https://quitta.org/)
 2. Em **Settings → Custom Domains**, `quitta.org` é o domínio principal e `www.quitta.org` redireciona para ele. [Domínios personalizados no Render](https://render.com/docs/custom-domains)
-3. A página inicial permite indexação, declara `https://quitta.org/` como endereço canônico e é a única URL no sitemap. Privacidade e 404 mantêm `noindex`. Em qualquer nova configuração de publicação, preserve esses limites. [Sitemap](https://quitta.org/sitemap.xml)
+3. A home e as páginas da Academy permitem indexação. O sitemap lista suas URLs canônicas com barra final. Privacidade e 404 mantêm `noindex`. [Sitemap](https://quitta.org/sitemap.xml)
+4. Após a publicação, confira se o sitemap atualizado e as URLs novas respondem com HTTP 200. Na propriedade de domínio `quitta.org`, confira o sitemap e use a Inspeção de URL para testar a Academy e solicitar a indexação dos guias. Se a propriedade estiver inacessível, peça acesso a um proprietário ou verifique o domínio por DNS. [Google Search Console](https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Aquitta.org) · [Verificação de propriedade](https://support.google.com/webmasters/answer/9008080?hl=pt-BR)
+5. Acompanhe indexação, impressões, cliques e consultas com filtro de página `/academy/`. Confira a inclusão do site nos recursos generativos da Busca nas configurações da propriedade e acompanhe o relatório de desempenho de IA generativa quando estiver disponível. [Controle de recursos generativos](https://support.google.com/webmasters/answer/16908024?hl=pt-BR) · [Relatório de desempenho de IA](https://support.google.com/webmasters/answer/16984139?hl=pt-BR)
