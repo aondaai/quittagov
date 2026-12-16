@@ -239,3 +239,15 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.diagnostico-outra-porta {
+  max-width: 35rem;
+  margin-top: 12px;
+  color: var(--cinza-verde);
+}
+
+.diagnostico-outra-porta a {
+  color: var(--cedula);
+  font-weight: 600;
+  text-underline-offset: 0.18em;
+}
