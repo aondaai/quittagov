@@ -7,7 +7,7 @@
     <title>Diagnóstico da dívida ativa municipal | Quitta Gov</title>
     <meta
       name="description"
-      content="Solicite um diagnóstico da dívida ativa da sua prefeitura. Defina prioridades para conciliar a carteira, estimar perdas e organizar a cobrança municipal."
+      content="Solicite um diagnóstico da dívida ativa da sua prefeitura. Defina prioridades para os lembretes e acordos, a conciliação da carteira, o ajuste para perdas e a cobrança."
     />
     <link rel="canonical" href="https://quitta.org/diagnostico-divida-ativa-municipal/" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -27,7 +27,7 @@
     <meta property="og:image" content="https://quitta.org/assets/og-quitta-gov.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Quitta Gov, assessoria para a dívida ativa municipal" />
+    <meta property="og:image:alt" content="Quitta Gov: receita pública em dia, do lembrete à dívida ativa" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="module" src="/js/main.js"></script>
     <script type="module" src="/js/diagnostico.js"></script>
@@ -46,8 +46,10 @@
           Menu <span aria-hidden="true">☰</span>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="/#publicos">Para quem</a>
+          <a href="/autarquias/">Autarquias</a>
           <a href="/#solucoes">Como ajudamos</a>
-          <a href="/#metodologia">Metodologia</a>
+          <a href="/#contratar">Como contratar</a>
           <a href="/diagnostico-divida-ativa-municipal/" aria-current="page">Diagnóstico</a>
           <a href="/academy/">Academy</a>
         </nav>
@@ -70,13 +72,22 @@
             <h1 id="diagnostico-titulo">Diagnóstico da <em>dívida ativa municipal</em></h1>
             <p class="diagnostico-lead">
               Converse com a Quitta Gov para identificar a primeira melhoria na
-              gestão da carteira da sua prefeitura. A conversa inicial parte de
-              indicadores públicos e informações institucionais.
+              cobrança da sua prefeitura, do lembrete antes do vencimento à
+              gestão da dívida ativa. A conversa inicial parte de indicadores
+              públicos e informações institucionais.
+            </p>
+            <p class="diagnostico-outra-porta">
+              É de uma autarquia ou de um conselho profissional?
+              <a href="/autarquias/#contato">Use o contato para autarquias</a>.
             </p>
             <a class="q-link diagnostico-atalho" href="#solicitar">Solicitar diagnóstico <span aria-hidden="true">↓</span></a>
             <section class="diagnostico-escopo" aria-labelledby="escopo-titulo">
               <h2 id="escopo-titulo">O que podemos avaliar</h2>
               <dl>
+                <div>
+                  <dt>Lembretes e acordos</dt>
+                  <dd>Régua antes e depois do vencimento, acordo e reparcelamento online e as regras da lei municipal.</dd>
+                </div>
                 <div>
                   <dt>Estoque e qualidade dos dados</dt>
                   <dd>Conciliação dos saldos, dados de inscrição e histórico de recebimentos.</dd>
@@ -97,15 +108,22 @@
             <p class="diagnostico-card-intro">
               Conte qual equipe cuida da dívida ativa e qual tema a prefeitura gostaria de avaliar.
             </p>
-            <form class="diagnostico-form" id="diagnostico-form" method="post" aria-describedby="diagnostico-orientacao" hidden>
+            <form
+              class="diagnostico-form"
+              id="diagnostico-form"
+              method="post"
+              aria-describedby="diagnostico-orientacao"
+              data-intro="Gostaríamos de conversar sobre o diagnóstico da dívida ativa do nosso município."
+              hidden
+            >
               <div class="diagnostico-form-localidade">
                 <div class="diagnostico-campo">
                   <label for="municipio">Município</label>
-                  <input id="municipio" name="municipio" type="text" maxlength="100" pattern=".*\S.*" required />
+                  <input id="municipio" name="municipio" type="text" maxlength="100" pattern=".*\S.*" data-label="Município" required />
                 </div>
                 <div class="diagnostico-campo">
                   <label for="uf">UF</label>
-                  <select id="uf" name="uf" required>
+                  <select id="uf" name="uf" data-label="UF" required>
                     <option value="">Selecione</option>
                     <option>AC</option>
                     <option>AL</option>
@@ -139,7 +157,7 @@
               </div>
               <div class="diagnostico-campo">
                 <label for="area">Área</label>
-                <select id="area" name="area" required>
+                <select id="area" name="area" data-label="Área" required>
                   <option value="">Selecione a área</option>
                   <option>Fazenda ou Tributação</option>
                   <option>Procuradoria</option>
@@ -151,12 +169,15 @@
               </div>
               <div class="diagnostico-campo">
                 <label for="email">E-mail institucional</label>
-                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required />
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" data-label="E-mail institucional" required />
               </div>
               <div class="diagnostico-campo">
                 <label for="prioridade">Prioridade <span class="microcopy">(opcional)</span></label>
-                <select id="prioridade" name="prioridade">
+                <select id="prioridade" name="prioridade" data-label="Prioridade">
                   <option value="">Selecione um tema</option>
+                  <option>Lembretes antes da inscrição</option>
+                  <option>Acordos e reparcelamento online</option>
+                  <option>Protesto e negativação</option>
                   <option>Conciliação e qualidade dos dados</option>
                   <option>Classificação por recuperabilidade</option>
                   <option>Ajuste para perdas</option>
@@ -215,14 +236,15 @@
             </svg>
             <span class="wordmark">quitta<span class="dot">.</span></span><span class="gov-tag">Gov</span>
           </a>
-          <p>Assessoria para a gestão da dívida ativa municipal.</p>
+          <p>Receita pública em dia, do lembrete à dívida ativa.</p>
         </div>
         <nav aria-label="Navegação do rodapé">
           <a href="/">Início</a>
+          <a href="/autarquias/">Autarquias</a>
           <a href="/academy/">Academy</a>
           <a href="/privacidade/">Privacidade</a>
         </nav>
-        <p class="footer-note">Quitta Gov. Iniciativa privada independente.</p>
+        <p class="footer-note">Quitta Gov, uma solução da Quitta AI Ltda, CNPJ 68.746.576/0001-36. Iniciativa privada independente.</p>
       </div>
     </footer>
   </body>

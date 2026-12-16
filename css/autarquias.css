@@ -1,0 +1,55 @@
+.regras {
+  border-top: 1px solid var(--hair);
+}
+
+.rule-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.rule-grid > article {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 20px;
+  border: 1px solid var(--hair);
+  border-top: 3px solid var(--cedula);
+  border-radius: 8px;
+  background: var(--branco);
+}
+
+.rule-grid dl > div {
+  padding-block: 8px;
+  border-top: 1px solid var(--hair);
+}
+
+.rule-grid dt {
+  color: var(--cedula);
+  font: 600 0.68rem/1.35 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.rule-grid dd {
+  margin: 3px 0 0;
+  color: var(--cinza-verde);
+  font-size: 0.94rem;
+}
+
+.rule-note {
+  padding: 11px 13px;
+  border-radius: 6px;
+  background: var(--recibo);
+  font-size: 0.88rem;
+}
+
+.contracting .text-links {
+  margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+  .rule-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

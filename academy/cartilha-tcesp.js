@@ -21,7 +21,7 @@ export const guiaCartilhaTcesp = {
       id: 'cartilha-oficial',
       title: 'Onde consultar a cartilha e os dados do TCESP?',
       html: `
-        <p>O Tribunal de Contas do Estado de São Paulo publicou em <strong>8 de dezembro de 2026</strong> a cartilha <cite>Classificação de créditos da dívida ativa, gestão eficiente da cobrança e securitização</cite>. O expediente identifica a primeira edição como outubro de 2026. O capítulo 17 traz um plano de implantação de referência em doze meses que cada município pode adaptar à própria estrutura.</p>
+        <p>O Tribunal de Contas do Estado de São Paulo divulgou em <strong>8 de dezembro de 2026</strong> a cartilha <cite>Classificação de créditos da dívida ativa, gestão eficiente da cobrança e securitização</cite>, 1ª edição de outubro de 2026. O capítulo 17 traz um plano de implantação de referência em doze meses que cada município pode adaptar à própria estrutura.</p>
         <ul>
           <li><a href="${cartilhaPdf}">Abrir a cartilha oficial em PDF</a> ou consultar a <a href="${publicacaoTcesp}">página da publicação</a>.</li>
           <li><a href="${questionarioTcesp}">Consultar o questionário oficial de diagnóstico</a>, divulgado pelo Comunicado GP nº 07/2026. Use os quesitos para levantar evidências sobre estrutura, cobrança, recuperabilidade, contabilidade e sistemas.</li>
@@ -73,12 +73,12 @@ export const guiaCartilhaTcesp = {
     {
       label: 'TCESP · Página da cartilha de dívida ativa',
       url: publicacaoTcesp,
-      note: 'Publicação oficial de 8 de dezembro de 2026.',
+      note: 'Página oficial da cartilha, 1ª edição de outubro de 2026, divulgada em 8 de dezembro de 2026.',
     },
     {
       label: 'TCESP · Cartilha de dívida ativa em PDF',
       url: cartilhaPdf,
-      note: 'Primeira edição, outubro de 2026. Capítulos 5 a 8, 14 e 15 a 17.',
+      note: '1ª edição de outubro de 2026, divulgada em 8 de dezembro de 2026. Capítulos 5 a 8, 14 e 15 a 17.',
     },
     {
       label: 'TCESP · Questionário de diagnóstico da gestão e cobrança',

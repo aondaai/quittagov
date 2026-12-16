@@ -981,3 +981,125 @@ table {
       color 0.15s ease;
   }
 }
+
+/* Públicos, módulos do software e contratação */
+.audiences {
+  border-bottom: 1px solid var(--hair);
+}
+.audience-grid,
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.audience-grid > article,
+.package-grid > article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid var(--hair);
+  border-top: 3px solid var(--cedula);
+  border-radius: 8px;
+  background: var(--branco);
+}
+.audience-grid p,
+.package-grid p {
+  color: var(--cinza-verde);
+  font-size: 0.94rem;
+}
+.audience-grid .audience-who,
+.package-grid .audience-who {
+  color: var(--tinta);
+  font-weight: 600;
+}
+.audience-grid .q-link {
+  margin-top: auto;
+  padding-top: 6px;
+}
+.solutions-subhead {
+  margin: 34px 0 14px;
+}
+.module-grid-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.module-grid-5 > li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  background: var(--branco);
+}
+.module-grid-5 h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.module-grid-5 p {
+  margin: 0;
+  color: var(--cinza-verde);
+  font-size: 0.9rem;
+}
+.module-grid-5 .module-step {
+  color: var(--cedula);
+  font: 600 0.68rem/1.35 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.contracting .source-note {
+  margin-top: 16px;
+}
+.contract-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contract-list > li {
+  display: grid;
+  gap: 3px;
+  padding: 12px 0;
+  border-top: 1px solid var(--hair);
+}
+.contract-list span {
+  color: var(--cinza-verde);
+}
+
+@media (max-width: 1180px) {
+  .module-grid-5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .module-grid-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .audience-grid,
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contract-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .module-grid-5 {
+    grid-template-columns: 1fr;
+  }
+}
