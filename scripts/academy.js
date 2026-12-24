@@ -8,6 +8,15 @@ const academyUrl = `${siteUrl}${academyPath}`;
 const organizationId = `${siteUrl}/#organizacao`;
 const imageUrl = `${siteUrl}/assets/og-quitta-gov.png`;
 const tcespUrl = 'https://www.tce.sp.gov.br/publicacoes/classificacao-creditos-divida-ativa-gestao-eficiente-cobranca-e-securitizacao';
+const organization = {
+  '@type': 'Organization',
+  '@id': organizationId,
+  name: 'Quitta Gov',
+  url: `${siteUrl}/`,
+  parentOrganization: {
+    '@type': 'Organization', name: 'Quitta AI Ltda', url: 'https://quitta.ai/', taxID: '68.746.576/0001-36',
+  },
+};
 const hubTitle = 'Academy | Gestão da dívida ativa municipal | Quitta Gov';
 const hubDescription = 'Guias da Quitta Gov sobre dívida ativa municipal, classificação por recuperabilidade, ajuste para perdas, cobrança seletiva e cartilha do TCESP.';
 const publicationDate = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' });
@@ -44,7 +53,7 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
   const structuredData = JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'Organization', '@id': organizationId, name: 'Quitta Gov', url: `${siteUrl}/` },
+      organization,
       breadcrumbSchema,
       ...schema,
     ],
@@ -73,7 +82,7 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
     <meta property="og:image" content="${imageUrl}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Quitta Gov, inteligência fiscal para municípios">
+    <meta property="og:image:alt" content="Quitta Gov: receita pública em dia, do lembrete à dívida ativa">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">${structuredData}</script>
     <script type="module" src="/js/main.js"></script>
@@ -87,8 +96,10 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
           Menu <span aria-hidden="true">☰</span>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="/#publicos">Para quem</a>
+          <a href="/autarquias/">Autarquias</a>
           <a href="/#solucoes">Como ajudamos</a>
-          <a href="/#metodologia">Metodologia</a>
+          <a href="/#contratar">Como contratar</a>
           <a href="${diagnosisPath}">Diagnóstico</a>
           <a class="academy-nav-link" href="${academyPath}" aria-current="${isArticle ? 'true' : 'page'}">Academy</a>
         </nav>
@@ -114,15 +125,16 @@ function documentLayout({ title, description, path, crumbs, schema, content, isA
       <div class="wrap footer-in">
         <div>
           ${logo}
-          <p>Inteligência e assessoria para a gestão da dívida ativa municipal.</p>
+          <p>Receita pública em dia, do lembrete à dívida ativa.</p>
         </div>
         <nav aria-label="Navegação do rodapé">
           <a href="/">Início</a>
+          <a href="/autarquias/">Autarquias</a>
           <a href="${academyPath}">Academy</a>
           <a href="${diagnosisPath}">Diagnóstico</a>
           <a href="/privacidade/">Privacidade</a>
         </nav>
-        <p class="footer-note">Quitta Gov. Iniciativa privada independente.</p>
+        <p class="footer-note">Quitta Gov, uma solução da Quitta AI Ltda, CNPJ 68.746.576/0001-36. Iniciativa privada independente.</p>
       </div>
     </footer>
   </body>
@@ -173,10 +185,13 @@ const hubContent = `<section class="academy-hero dark-section" aria-labelledby="
       <section class="academy-contact" aria-labelledby="academy-contact-title">
         <div class="wrap academy-contact-inner">
           <div>
-            <h2 id="academy-contact-title">Por onde seu município pode começar?</h2>
-            <p>A Quitta Gov oferece um diagnóstico preliminar da gestão da carteira municipal.</p>
+            <h2 id="academy-contact-title">Por onde sua entidade pode começar?</h2>
+            <p>A Quitta Gov oferece um diagnóstico preliminar com dados públicos, para prefeituras, autarquias e conselhos.</p>
           </div>
-          <a class="q-btn q-btn-primary" href="${diagnosisPath}">Conhecer o diagnóstico <span aria-hidden="true">↗</span></a>
+          <div class="academy-contact-actions">
+            <a class="q-btn q-btn-primary" href="${diagnosisPath}">Diagnóstico municipal <span aria-hidden="true">↗</span></a>
+            <a class="q-link" href="/autarquias/#contato">Contato para autarquias <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>`;
 

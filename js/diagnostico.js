@@ -1,3 +1,5 @@
+import { composeRequest, mailtoHref } from './mensagem.js';
+
 const form = document.querySelector('#diagnostico-form');
 const prepared = document.querySelector('#diagnostico-preparado');
 const message = document.querySelector('#diagnostico-mensagem');
@@ -9,26 +11,11 @@ const contact = new URL(document.querySelector('#diagnostico-email').href);
 form.addEventListener('submit', (event) => {
   event.preventDefault();
 
-  const fields = new FormData(form);
-  const municipality = fields.get('municipio').trim();
-  const state = fields.get('uf');
-  const department = fields.get('area');
-  const email = fields.get('email').trim();
-  const priority = fields.get('prioridade');
-  const lines = [
-    'Olá, equipe da Quitta Gov.',
-    '',
-    'Gostaríamos de conversar sobre o diagnóstico da dívida ativa do nosso município.',
-    '',
-    `Município e UF: ${municipality} / ${state}`,
-    `Área: ${department}`,
-    `E-mail institucional: ${email}`,
-  ];
-  if (priority) lines.push(`Prioridade: ${priority}`);
+  const entries = [...form.querySelectorAll('[data-label]')].map((field) => [field.dataset.label, field.value]);
+  const lines = composeRequest({ intro: form.dataset.intro, entries });
 
   message.value = lines.join('\n');
-  const subject = contact.searchParams.get('subject');
-  emailLink.href = `${contact.protocol}${contact.pathname}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\r\n'))}`;
+  emailLink.href = mailtoHref(contact.pathname, contact.searchParams.get('subject'), lines);
   prepared.hidden = false;
   message.focus();
   status.textContent = 'E-mail preparado para revisão e envio.';
