@@ -210,11 +210,11 @@ const hub = {
 };
 
 function articlePage(article) {
-  const { slug, title, description, category, readTime, publishedOn, summary, sections, sources, related } = article;
+  const { slug, title, description, category, readTime, publishedOn, updatedOn, summary, sections, sources, related } = article;
   const path = articlePath(slug);
   const url = `${siteUrl}${path}`;
   const publishedTime = publishedOn
-    ? `<time datetime="${publishedOn}">${publicationDate.format(new Date(publishedOn))}</time>`
+    ? `<time datetime="${updatedOn ?? publishedOn}">${updatedOn ? 'Atualizado em ' : ''}${publicationDate.format(new Date(updatedOn ?? publishedOn))}</time>`
     : '';
   const content = `<article aria-labelledby="guia-title">
         <header class="academy-article-hero">
@@ -264,6 +264,9 @@ function articlePage(article) {
 
   return {
     path,
+    title,
+    description,
+    lastmod: updatedOn ?? publishedOn,
     html: documentLayout({
       title: `${title} | Quitta Gov`,
       description,
@@ -284,6 +287,8 @@ function articlePage(article) {
           inLanguage: 'pt-BR',
           articleSection: category,
           datePublished: publishedOn,
+          dateModified: updatedOn ?? publishedOn,
+          image: imageUrl,
           author: { '@id': organizationId },
           publisher: { '@id': organizationId },
           citation: sources.map(({ url: sourceUrl }) => sourceUrl),
