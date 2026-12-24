@@ -46,7 +46,10 @@ for (const { path, html } of academyPages) {
 }
 
 const sitemapEntries = ['/', '/diagnostico-divida-ativa-municipal/', ...academyPages.map(({ path }) => path)]
-  .map((path) => `  <url><loc>${new URL(path, siteUrl)}</loc></url>`)
+  .map((path) => {
+    const lastmod = academyPages.find((page) => page.path === path)?.lastmod;
+    return `  <url><loc>${new URL(path, siteUrl)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`;
+  })
   .join('\n');
 await writeFile(new URL('sitemap.xml', dist), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -54,4 +57,21 @@ ${sitemapEntries}
 </urlset>
 `);
 
-console.log(`${publicFiles.length + academyPages.length + 1} arquivos estáticos em dist/.`);
+const guides = academyPages.filter(({ title }) => title);
+await writeFile(new URL('llms.txt', dist), `# Quitta Gov
+
+> Assessoria para prefeituras na gestão da dívida ativa municipal: diagnóstico da carteira,
+> classificação por recuperabilidade, ajuste para perdas e cobrança. Iniciativa privada independente.
+
+## Páginas principais
+
+- [Início](${siteUrl}/): como a Quitta Gov apoia Fazenda, Procuradoria e Controladoria.
+- [Diagnóstico da dívida ativa](${siteUrl}/diagnostico-divida-ativa-municipal/): solicitação de diagnóstico preliminar da carteira municipal.
+- [Quitta](https://quitta.ai/): recuperação de crédito para empresas não bancárias.
+
+## Academy: guias de dívida ativa municipal
+
+${guides.map(({ path, title, description }) => `- [${title}](${new URL(path, siteUrl)}): ${description}`).join('\n')}
+`);
+
+console.log(`${publicFiles.length + academyPages.length + 2} arquivos estáticos em dist/.`);

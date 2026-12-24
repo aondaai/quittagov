@@ -11,14 +11,25 @@ export const articles = [
   securitizacaoSalvador,
   {
     slug: 'divida-ativa-municipal',
-    title: 'Dívida ativa municipal: o que é e como gerir',
+    title: 'Dívida ativa municipal: o que é, CDA e como gerir',
     description:
-      'Entenda como um crédito entra na dívida ativa municipal, quando a prefeitura emite a CDA e como conciliar o estoque com os recebimentos.',
+      'O que é dívida ativa municipal, o que é a CDA da prefeitura, quando ela é emitida e como conciliar o estoque inscrito com os recebimentos.',
+    publishedOn: '2026-12-15',
+    updatedOn: '2026-12-24',
     category: 'Fundamentos',
     readTime: 5,
     summary:
       'Dívida ativa municipal é o conjunto de créditos vencidos da Fazenda municipal, tributários ou não tributários, regularmente inscritos após a verificação de certeza, liquidez e exigibilidade. A prefeitura trata a inscrição, a cobrança e a contabilização como etapas distintas. Para gerir a carteira, ela precisa conciliar o saldo inscrito, identificar quais créditos estão aptos à cobrança e acompanhar os recebimentos.',
     sections: [
+      {
+        id: 'o-que-e-cda',
+        title: 'O que é a CDA da prefeitura?',
+        html: `
+          <p><strong>CDA é a Certidão de Dívida Ativa, o documento que a prefeitura emite a partir da inscrição de um débito vencido e não pago.</strong> Ela identifica o devedor, a origem, o fundamento legal e o valor do crédito, e vale como título executivo extrajudicial (CPC, art. 784, IX). Com ela, o município pode levar o débito a protesto ou ajuizar a execução fiscal.</p>
+          <p>Dívida ativa é o conjunto de créditos inscritos. A CDA é a certidão que comprova a inscrição. Pelo art. 204 do CTN, a dívida tributária regularmente inscrita tem presunção de certeza e liquidez, que o devedor pode afastar com prova inequívoca.</p>
+          <p>Este guia é voltado às equipes da prefeitura. O contribuinte que quer consultar ou pagar um débito deve usar o canal da Fazenda ou da Procuradoria do próprio município.</p>
+        `,
+      },
       {
         id: 'natureza-dos-creditos',
         title: 'Qual é a diferença entre dívida ativa tributária e não tributária?',
@@ -74,6 +85,11 @@ export const articles = [
         note: 'Art. 198 e arts. 201 a 204. Sigilo fiscal, inscrição e certidão.',
       },
       {
+        label: 'Código de Processo Civil',
+        url: 'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm',
+        note: 'Art. 784, IX. Certidão de dívida ativa como título executivo extrajudicial.',
+      },
+      {
         label: 'Lei de Execução Fiscal',
         url: 'https://www.planalto.gov.br/ccivil_03/leis/l6830.htm',
         note: 'Art. 2º, §§ 3º, 5º e 6º. Inscrição, termo e elementos da CDA.',
@@ -88,6 +104,7 @@ export const articles = [
   },
   {
     slug: 'classificacao-divida-ativa',
+    publishedOn: '2026-12-15',
     title: 'Classificação da dívida ativa por recuperabilidade',
     description:
       'Veja como classificar a dívida ativa municipal em classes A a D, documentar as evidências e usar o histórico no cálculo do ajuste para perdas.',
@@ -156,6 +173,7 @@ export const articles = [
   },
   {
     slug: 'cobranca-seletiva-divida-ativa',
+    publishedOn: '2026-12-15',
     title: 'Cobrança seletiva da dívida ativa municipal',
     description:
       'Aprenda a priorizar créditos municipais, documentar medidas administrativas e organizar o encaminhamento para protesto ou execução fiscal.',
