@@ -16,7 +16,7 @@ export const securitizacaoSalvador = {
     'Salvador anunciou R$ 339 milhões com a securitização da dívida ativa. Entenda a operação, o que a lei exige e o que sua prefeitura precisa preparar antes.',
   category: 'Securitização',
   readTime: 6,
-  publishedOn: '2026-12-23',
+  publishedOn: '2026-12-24',
   summary:
     'Salvador anunciou a entrada imediata de R$ 339 milhões com a securitização de sua dívida ativa. O caso mostra que créditos em atraso podem virar recursos para previdência e investimento. Mostra também que o valor vem do histórico de recuperação, e que o tamanho do estoque diz pouco sobre ele. Antes de pensar no mercado, a prefeitura precisa de cadastro confiável, carteira classificada e cobrança em funcionamento.',
   sections: [
