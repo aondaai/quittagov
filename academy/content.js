@@ -1,5 +1,6 @@
 import { ajustePerdas } from './ajuste-perdas.js';
 import { guiaCartilhaTcesp } from './cartilha-tcesp.js';
+import { securitizacaoSalvador } from './securitizacao-salvador.js';
 
 const cartilhaTcesp =
   'https://www.tce.sp.gov.br/publicacoes/classificacao-creditos-divida-ativa-gestao-eficiente-cobranca-e-securitizacao';
@@ -7,6 +8,7 @@ const codigoTributario =
   'https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm';
 
 export const articles = [
+  securitizacaoSalvador,
   {
     slug: 'divida-ativa-municipal',
     title: 'Dívida ativa municipal: o que é e como gerir',
