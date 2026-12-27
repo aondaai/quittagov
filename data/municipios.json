@@ -1,0 +1,3602 @@
+[
+  {
+    "ibge": 3501608,
+    "nome": "Americana",
+    "uf": "SP",
+    "slug": "americana-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 444794883.54,
+        "naoTributaria": 709070559.15,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 486768132.8,
+        "naoTributaria": 758091244.42,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 521600361.58,
+        "naoTributaria": 716078285.46,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 33144315.99,
+        "encargos": 10743759.15,
+        "tributariaPropria": 436056391.94,
+        "porTributo": {
+          "iptu": 18956727.16,
+          "iss": 7163284.36,
+          "itbi": 2482.34,
+          "taxas": 4899208.34,
+          "servicos": 11100990.15,
+          "outros": 1765382.79
+        },
+        "dividaAtiva": 43888075.14
+      },
+      "2025": {
+        "principal": 72631969.01,
+        "encargos": 38418877.61,
+        "tributariaPropria": 477674797.85,
+        "porTributo": {
+          "iptu": 18060302.03,
+          "iss": 12592189.7,
+          "itbi": 0,
+          "taxas": 5858932.28,
+          "servicos": 18670968.62,
+          "outros": 55868453.99
+        },
+        "dividaAtiva": 111050846.62
+      }
+    }
+  },
+  {
+    "ibge": 3502507,
+    "nome": "Aparecida",
+    "uf": "SP",
+    "slug": "aparecida-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 152157377.49,
+        "naoTributaria": 6134285.9,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 162250252.5,
+        "naoTributaria": 7171727.21,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 165460696.37,
+        "naoTributaria": 7438464.79,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3321469.61,
+        "encargos": 0,
+        "tributariaPropria": 58930518.15,
+        "porTributo": {
+          "iptu": 2500230.34,
+          "iss": 821239.27,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 0,
+          "outros": 0
+        },
+        "dividaAtiva": 3321469.61
+      },
+      "2025": {
+        "principal": 4204616.66,
+        "encargos": 138.16,
+        "tributariaPropria": 71395151.62,
+        "porTributo": {
+          "iptu": 3269546.02,
+          "iss": 927086.85,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 0,
+          "outros": 8121.95
+        },
+        "dividaAtiva": 4204754.82
+      }
+    }
+  },
+  {
+    "ibge": 3502804,
+    "nome": "Araçatuba",
+    "uf": "SP",
+    "slug": "aracatuba-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 519207766.75,
+        "naoTributaria": 26706121.67,
+        "ajuste": 696850.52,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 566534259.92,
+        "naoTributaria": 27171214.57,
+        "ajuste": 1388928.69,
+        "outrosCreditos": 1590000
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 605635687.2,
+        "naoTributaria": 27127281.78,
+        "ajuste": 1388928.69,
+        "outrosCreditos": 1590000
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 19662526.66,
+        "encargos": 7829083.13,
+        "tributariaPropria": 287041889.56,
+        "porTributo": {
+          "iptu": 13998564.08,
+          "iss": 3053249.93,
+          "itbi": 35730.41,
+          "taxas": 10292358.94,
+          "servicos": 0,
+          "outros": 111706.43
+        },
+        "dividaAtiva": 27491609.79
+      },
+      "2025": {
+        "principal": 26166528.43,
+        "encargos": 9868410.08,
+        "tributariaPropria": 316193768.62,
+        "porTributo": {
+          "iptu": 17667623.21,
+          "iss": 4485851.26,
+          "itbi": 77741.85,
+          "taxas": 13663366.56,
+          "servicos": 0,
+          "outros": 140355.63
+        },
+        "dividaAtiva": 36034938.51
+      }
+    }
+  },
+  {
+    "ibge": 3503307,
+    "nome": "Araras",
+    "uf": "SP",
+    "slug": "araras-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 10924832.36,
+        "tributaria": 217297591.32,
+        "naoTributaria": 168185177.24,
+        "ajuste": 57227401.86,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 4721699.86,
+        "tributaria": 244899706.69,
+        "naoTributaria": 154045172.14,
+        "ajuste": 57227401.86,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 4503961.16,
+        "tributaria": 249176271.86,
+        "naoTributaria": 144165824.21,
+        "ajuste": 57227401.86,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 17236049.84,
+        "encargos": 5847190.14,
+        "tributariaPropria": 206362737.93,
+        "porTributo": {
+          "iptu": 12987844.1,
+          "iss": 1151218.94,
+          "itbi": 79462.24,
+          "taxas": 476866.35,
+          "servicos": 90906.63,
+          "outros": 8296941.72
+        },
+        "dividaAtiva": 23083239.98
+      },
+      "2025": {
+        "principal": 17633267.09,
+        "encargos": 6059606.93,
+        "tributariaPropria": 223595305.17,
+        "porTributo": {
+          "iptu": 13906969.93,
+          "iss": 1451144.87,
+          "itbi": 12014.39,
+          "taxas": 380793.09,
+          "servicos": 7463422.83,
+          "outros": 478528.91
+        },
+        "dividaAtiva": 23692874.02
+      }
+    }
+  },
+  {
+    "ibge": 3504503,
+    "nome": "Avaré",
+    "uf": "SP",
+    "slug": "avare-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 303667810.09,
+        "naoTributaria": 27028628,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 222915444.41,
+        "naoTributaria": 111526600.27,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 289095748.68,
+        "naoTributaria": 24790871.52,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 11769909.62,
+        "encargos": 4470145.88,
+        "tributariaPropria": 122007723.94,
+        "porTributo": {
+          "iptu": 9226939.66,
+          "iss": 1246044.36,
+          "itbi": 119173.44,
+          "taxas": 3263516.93,
+          "servicos": 0,
+          "outros": 2384381.11
+        },
+        "dividaAtiva": 16240055.5
+      },
+      "2025": {
+        "principal": 15676796.35,
+        "encargos": 2560197.08,
+        "tributariaPropria": 132426651.76,
+        "porTributo": {
+          "iptu": 10630492.14,
+          "iss": 1508203.04,
+          "itbi": 0,
+          "taxas": 3665253.37,
+          "servicos": 0,
+          "outros": 2433044.88
+        },
+        "dividaAtiva": 18236993.43
+      }
+    }
+  },
+  {
+    "ibge": 3508405,
+    "nome": "Cabreúva",
+    "uf": "SP",
+    "slug": "cabreuva-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 114867380.69,
+        "naoTributaria": 3767734.22,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 154598187.26,
+        "naoTributaria": 4017601.81,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 97203462.02,
+        "naoTributaria": 3873381.54,
+        "ajuste": 1394415,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3576015.34,
+        "encargos": 674159.44,
+        "tributariaPropria": 68337206.94,
+        "porTributo": {
+          "iptu": 2473782.69,
+          "iss": 752552.04,
+          "itbi": 0,
+          "taxas": 901246.46,
+          "servicos": 0,
+          "outros": 122593.59
+        },
+        "dividaAtiva": 4250174.78
+      },
+      "2025": {
+        "principal": 4097683.07,
+        "encargos": 761513.82,
+        "tributariaPropria": 74660501.47,
+        "porTributo": {
+          "iptu": 2726171.19,
+          "iss": 697917.85,
+          "itbi": 0,
+          "taxas": 1161430.42,
+          "servicos": 0,
+          "outros": 273677.43
+        },
+        "dividaAtiva": 4859196.89
+      }
+    }
+  },
+  {
+    "ibge": 3509007,
+    "nome": "Caieiras",
+    "uf": "SP",
+    "slug": "caieiras-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 238485996.93,
+        "naoTributaria": 25666927.13,
+        "ajuste": 12678014.62,
+        "outrosCreditos": 4693307.76
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 236815479.76,
+        "naoTributaria": 27675346.93,
+        "ajuste": 12678014.62,
+        "outrosCreditos": 5559261.12
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 274620344.53,
+        "naoTributaria": 30469689.7,
+        "ajuste": 12678014.62,
+        "outrosCreditos": 2612834.4
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 6903212.42,
+        "encargos": 2314634.48,
+        "tributariaPropria": 138002911.76,
+        "porTributo": {
+          "iptu": 5196612.67,
+          "iss": 1008752.18,
+          "itbi": 3527.42,
+          "taxas": 1870811.74,
+          "servicos": 0,
+          "outros": 1138142.89
+        },
+        "dividaAtiva": 9217846.9
+      },
+      "2025": {
+        "principal": 7834733.63,
+        "encargos": 3369706.07,
+        "tributariaPropria": 148959237.67,
+        "porTributo": {
+          "iptu": 6215160.33,
+          "iss": 997902.01,
+          "itbi": 1908.76,
+          "taxas": 2660257.86,
+          "servicos": 0,
+          "outros": 1329210.74
+        },
+        "dividaAtiva": 11204439.7
+      }
+    }
+  },
+  {
+    "ibge": 3509700,
+    "nome": "Campos do Jordão",
+    "uf": "SP",
+    "slug": "campos-do-jordao-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 584483287.59,
+        "naoTributaria": 12226839.97,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 598009893.91,
+        "naoTributaria": 11979208.35,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 625724978.53,
+        "naoTributaria": 11764658.51,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 15966803.3,
+        "encargos": 7056446,
+        "tributariaPropria": 152127344.37,
+        "porTributo": {
+          "iptu": 18542666.97,
+          "iss": 1311183.18,
+          "itbi": 1041.62,
+          "taxas": 2907072.42,
+          "servicos": 0,
+          "outros": 261285.11
+        },
+        "dividaAtiva": 23023249.3
+      },
+      "2025": {
+        "principal": 10299401.28,
+        "encargos": 7397811.53,
+        "tributariaPropria": 157091987.53,
+        "porTributo": {
+          "iptu": 13354351.1,
+          "iss": 1397923.13,
+          "itbi": 11.65,
+          "taxas": 2730377.09,
+          "servicos": 0,
+          "outros": 214549.84
+        },
+        "dividaAtiva": 17697212.81
+      }
+    }
+  },
+  {
+    "ibge": 3510500,
+    "nome": "Caraguatatuba",
+    "uf": "SP",
+    "slug": "caraguatatuba-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 847725002.12,
+        "naoTributaria": 10271177.67,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 4026572.72,
+        "tributaria": 820593942.46,
+        "naoTributaria": 10566135.81,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 951604081.29,
+        "naoTributaria": 10037975.17,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 16586573.71,
+        "encargos": 6253273.53,
+        "tributariaPropria": 323367399.36,
+        "porTributo": {
+          "iptu": 18533532.49,
+          "iss": 2141208.44,
+          "itbi": 0,
+          "taxas": 1959208.83,
+          "servicos": 0,
+          "outros": 205897.48
+        },
+        "dividaAtiva": 22839847.24
+      },
+      "2025": {
+        "principal": 143735553.97,
+        "encargos": 7728760.21,
+        "tributariaPropria": 452414830,
+        "porTributo": {
+          "iptu": 145202024.57,
+          "iss": 2306055.7,
+          "itbi": 0,
+          "taxas": 3817641.82,
+          "servicos": 0,
+          "outros": 138592.09
+        },
+        "dividaAtiva": 151464314.18
+      }
+    }
+  },
+  {
+    "ibge": 3510609,
+    "nome": "Carapicuíba",
+    "uf": "SP",
+    "slug": "carapicuiba-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 0,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 1420591788.39
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 0,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 1532618276.78
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 0,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 1651589003.65
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 19559164.29,
+        "encargos": 6503474.15,
+        "tributariaPropria": 242603442.2,
+        "porTributo": {
+          "iptu": 20223052.12,
+          "iss": 660862.54,
+          "itbi": 0,
+          "taxas": 3013.83,
+          "servicos": 0,
+          "outros": 5175709.95
+        },
+        "dividaAtiva": 26062638.44
+      },
+      "2025": {
+        "principal": 23267911.77,
+        "encargos": 4829525.25,
+        "tributariaPropria": 275664735.97,
+        "porTributo": {
+          "iptu": 25803298.33,
+          "iss": 658067.18,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 0,
+          "outros": 1636071.51
+        },
+        "dividaAtiva": 28097437.02
+      }
+    }
+  },
+  {
+    "ibge": 3513801,
+    "nome": "Diadema",
+    "uf": "SP",
+    "slug": "diadema-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 2056934369.93,
+        "naoTributaria": 447624720.94,
+        "ajuste": 280717013.75,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 2099152365.83,
+        "naoTributaria": 454668551.42,
+        "ajuste": 294079143.6,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 74849265.28,
+        "tributaria": 3008571943.87,
+        "naoTributaria": 1022926090.69,
+        "ajuste": 303303161.2,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 13012353.83,
+        "encargos": 9735456.11,
+        "tributariaPropria": 585363692.26,
+        "porTributo": {
+          "iptu": 14226128.8,
+          "iss": 2571716.37,
+          "itbi": 25763.01,
+          "taxas": 1777503.15,
+          "servicos": 0,
+          "outros": 4146698.61
+        },
+        "dividaAtiva": 22747809.94
+      },
+      "2025": {
+        "principal": 23400706.82,
+        "encargos": 8323873.62,
+        "tributariaPropria": 607873151.69,
+        "porTributo": {
+          "iptu": 20731948.66,
+          "iss": 5335987.72,
+          "itbi": 252530.23,
+          "taxas": 1292170.73,
+          "servicos": 0,
+          "outros": 4111943.1
+        },
+        "dividaAtiva": 31724580.44
+      }
+    }
+  },
+  {
+    "ibge": 3514106,
+    "nome": "Dois Córregos",
+    "uf": "SP",
+    "slug": "dois-corregos-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 77918670.59,
+        "naoTributaria": 2512793.15,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 85682139.39,
+        "naoTributaria": 2768214.38,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 89457084.06,
+        "naoTributaria": 5720436.63,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 1248823.53,
+        "encargos": 334728.35,
+        "tributariaPropria": 19133035.14,
+        "porTributo": {
+          "iptu": 1044981.33,
+          "iss": 90827.76,
+          "itbi": 0,
+          "taxas": 1452.8,
+          "servicos": 385489.39,
+          "outros": 60800.6
+        },
+        "dividaAtiva": 1583551.88
+      },
+      "2025": {
+        "principal": 3766321.42,
+        "encargos": 449440.89,
+        "tributariaPropria": 20087318.19,
+        "porTributo": {
+          "iptu": 1350060.44,
+          "iss": 105688.53,
+          "itbi": 0,
+          "taxas": 3243.47,
+          "servicos": 2627120.56,
+          "outros": 129649.31
+        },
+        "dividaAtiva": 4215762.31
+      }
+    }
+  },
+  {
+    "ibge": 3515004,
+    "nome": "Embu das Artes",
+    "uf": "SP",
+    "slug": "embu-das-artes-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 104153930.77,
+        "tributaria": 867833434.66,
+        "naoTributaria": 8273234.22,
+        "ajuste": 8300440.85,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1058315930.26,
+        "naoTributaria": 8240763.52,
+        "ajuste": 13441542.69,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 20988161.56,
+        "tributaria": 1182187773.8,
+        "naoTributaria": 8196338.08,
+        "ajuste": 17213618.02,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 10676217.11,
+        "encargos": 4893197.9,
+        "tributariaPropria": 245366246.18,
+        "porTributo": {
+          "iptu": 12175955.54,
+          "iss": 2022551.44,
+          "itbi": 9249.75,
+          "taxas": 1329187.58,
+          "servicos": 0,
+          "outros": 32470.7
+        },
+        "dividaAtiva": 15569415.01
+      },
+      "2025": {
+        "principal": 17918490.84,
+        "encargos": 5046420.1,
+        "tributariaPropria": 272919363.65,
+        "porTributo": {
+          "iptu": 20211067.69,
+          "iss": 1805012.12,
+          "itbi": 87.78,
+          "taxas": 904317.91,
+          "servicos": 0,
+          "outros": 44425.44
+        },
+        "dividaAtiva": 22964910.94
+      }
+    }
+  },
+  {
+    "ibge": 3515103,
+    "nome": "Embu-Guaçu",
+    "uf": "SP",
+    "slug": "embu-guacu-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 365539123.17,
+        "naoTributaria": 23293512.67,
+        "ajuste": 7007440.53,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 408143825.47,
+        "naoTributaria": 26651396.06,
+        "ajuste": 7825742.45,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 448530060.09,
+        "naoTributaria": 29271744.96,
+        "ajuste": 8693499.51,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 4647367.05,
+        "encargos": 1104528.54,
+        "tributariaPropria": 56214522.95,
+        "porTributo": {
+          "iptu": 3206547.78,
+          "iss": 177624.33,
+          "itbi": 0,
+          "taxas": 2093038.79,
+          "servicos": 0,
+          "outros": 274684.69
+        },
+        "dividaAtiva": 5751895.59
+      },
+      "2025": {
+        "principal": 5841485.33,
+        "encargos": 914328.25,
+        "tributariaPropria": 62792819.01,
+        "porTributo": {
+          "iptu": 3834099.96,
+          "iss": 242296.79,
+          "itbi": 0,
+          "taxas": 2345620.76,
+          "servicos": 0,
+          "outros": 333796.07
+        },
+        "dividaAtiva": 6755813.58
+      }
+    }
+  },
+  {
+    "ibge": 3516309,
+    "nome": "Francisco Morato",
+    "uf": "SP",
+    "slug": "francisco-morato-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 386076078.21,
+        "naoTributaria": 2731843.3,
+        "ajuste": 972734.1,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 407307220.42,
+        "naoTributaria": 78293.2,
+        "ajuste": 7226590.68,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 427299383.83,
+        "naoTributaria": 906156.99,
+        "ajuste": 4204134.67,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 8871604.47,
+        "encargos": 10672609.09,
+        "tributariaPropria": 94528927.7,
+        "porTributo": {
+          "iptu": 9062760.65,
+          "iss": 2667705.41,
+          "itbi": 0,
+          "taxas": 7788058.25,
+          "servicos": 0,
+          "outros": 25689.25
+        },
+        "dividaAtiva": 19544213.56
+      },
+      "2025": {
+        "principal": 9747128.9,
+        "encargos": 2983776.54,
+        "tributariaPropria": 97908157.55,
+        "porTributo": {
+          "iptu": 9904987,
+          "iss": 1854535.86,
+          "itbi": 0,
+          "taxas": 936653.92,
+          "servicos": 0,
+          "outros": 34728.66
+        },
+        "dividaAtiva": 12730905.44
+      }
+    }
+  },
+  {
+    "ibge": 3516408,
+    "nome": "Franco da Rocha",
+    "uf": "SP",
+    "slug": "franco-da-rocha-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 472899526.98,
+        "tributaria": 260318807.89,
+        "naoTributaria": 11907658.78,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 457943340.63,
+        "tributaria": 259307582.43,
+        "naoTributaria": 11907658.78,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 66800000,
+        "tributaria": 214111858.02,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 11923349.49,
+        "encargos": 4945549.42,
+        "tributariaPropria": 162606896.36,
+        "porTributo": {
+          "iptu": 6847219.08,
+          "iss": 2609454.2,
+          "itbi": 29202.57,
+          "taxas": 6847833.23,
+          "servicos": 0,
+          "outros": 535189.83
+        },
+        "dividaAtiva": 16868898.91
+      },
+      "2025": {
+        "principal": 9739470.15,
+        "encargos": 2751503.42,
+        "tributariaPropria": 173258383.33,
+        "porTributo": {
+          "iptu": 6141780.41,
+          "iss": 1038898.35,
+          "itbi": 9453.64,
+          "taxas": 5167116.25,
+          "servicos": 0,
+          "outros": 133724.92
+        },
+        "dividaAtiva": 12490973.57
+      }
+    }
+  },
+  {
+    "ibge": 3519709,
+    "nome": "Ibiúna",
+    "uf": "SP",
+    "slug": "ibiuna-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 344030178.62,
+        "naoTributaria": 33932487.87,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 382842017.85,
+        "naoTributaria": 34740525.78,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 417885061.31,
+        "naoTributaria": 39054075.36,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 8727921.76,
+        "encargos": 2601185.46,
+        "tributariaPropria": 87339624.36,
+        "porTributo": {
+          "iptu": 7259584.76,
+          "iss": 3280517.6,
+          "itbi": 3618.54,
+          "taxas": 729142.42,
+          "servicos": 0,
+          "outros": 56243.9
+        },
+        "dividaAtiva": 11329107.22
+      },
+      "2025": {
+        "principal": 8591572.33,
+        "encargos": 1920737.84,
+        "tributariaPropria": 89929513.03,
+        "porTributo": {
+          "iptu": 7856808.34,
+          "iss": 1656172.2,
+          "itbi": 4687.49,
+          "taxas": 943588.38,
+          "servicos": 0,
+          "outros": 51053.76
+        },
+        "dividaAtiva": 10512310.17
+      }
+    }
+  },
+  {
+    "ibge": 3520301,
+    "nome": "Iguape",
+    "uf": "SP",
+    "slug": "iguape-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 219035026.07,
+        "naoTributaria": 16599044.17,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 296845505.5,
+        "naoTributaria": 16738376.83,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 457513.02,
+        "tributaria": 369343845.23,
+        "naoTributaria": 17003875.65,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 1567267.55,
+        "encargos": 648179.74,
+        "tributariaPropria": 25282153.59,
+        "porTributo": {
+          "iptu": 1907877.76,
+          "iss": 66803.43,
+          "itbi": 0,
+          "taxas": 240705.73,
+          "servicos": 0,
+          "outros": 60.37
+        },
+        "dividaAtiva": 2215447.29
+      },
+      "2025": {
+        "principal": 2017732.83,
+        "encargos": 427419.43,
+        "tributariaPropria": 25231017.39,
+        "porTributo": {
+          "iptu": 2134128.42,
+          "iss": 86503.06,
+          "itbi": 0,
+          "taxas": 224520.78,
+          "servicos": 0,
+          "outros": 0
+        },
+        "dividaAtiva": 2445152.26
+      }
+    }
+  },
+  {
+    "ibge": 3521804,
+    "nome": "Itaí",
+    "uf": "SP",
+    "slug": "itai-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 126022201.65,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 127971814.36,
+        "naoTributaria": 0,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 18576000,
+        "tributaria": 137198415.83,
+        "naoTributaria": 1963166,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 1416725.1,
+        "encargos": 808887.2,
+        "tributariaPropria": 35013638.57,
+        "porTributo": {
+          "iptu": 2027772.03,
+          "iss": 99580.81,
+          "itbi": 0,
+          "taxas": 81964.27,
+          "servicos": 0,
+          "outros": 16295.19
+        },
+        "dividaAtiva": 2225612.3
+      },
+      "2025": {
+        "principal": 1771489.52,
+        "encargos": 1180964.77,
+        "tributariaPropria": 35130489.19,
+        "porTributo": {
+          "iptu": 2630199.07,
+          "iss": 178765.01,
+          "itbi": 0,
+          "taxas": 121436.66,
+          "servicos": 2.65,
+          "outros": 22050.9
+        },
+        "dividaAtiva": 2952454.29
+      }
+    }
+  },
+  {
+    "ibge": 3522109,
+    "nome": "Itanhaém",
+    "uf": "SP",
+    "slug": "itanhaem-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 1678315999.49,
+        "naoTributaria": 197004690.1,
+        "ajuste": 505907657.01,
+        "outrosCreditos": 2801919.94
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1834194203.83,
+        "naoTributaria": 221028689.43,
+        "ajuste": 513230875.85,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 2000813713.92,
+        "naoTributaria": 249228610.04,
+        "ajuste": 996285580.12,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 28211828.87,
+        "encargos": 7457296.34,
+        "tributariaPropria": 240524530.9,
+        "porTributo": {
+          "iptu": 23474943.42,
+          "iss": 1355819.19,
+          "itbi": 18444.55,
+          "taxas": 9468639.27,
+          "servicos": 0,
+          "outros": 1351278.78
+        },
+        "dividaAtiva": 35669125.21
+      },
+      "2025": {
+        "principal": 32387456.36,
+        "encargos": 10489946.91,
+        "tributariaPropria": 268094276.63,
+        "porTributo": {
+          "iptu": 27879555.41,
+          "iss": 1651621.15,
+          "itbi": 64106.5,
+          "taxas": 11484997.56,
+          "servicos": 0,
+          "outros": 1797122.65
+        },
+        "dividaAtiva": 42877403.27
+      }
+    }
+  },
+  {
+    "ibge": 3522208,
+    "nome": "Itapecerica da Serra",
+    "uf": "SP",
+    "slug": "itapecerica-da-serra-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 424351880.22,
+        "naoTributaria": 41864809.35,
+        "ajuste": 20736005.42,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 474240000.64,
+        "naoTributaria": 42522005.96,
+        "ajuste": 20736005.42,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 557073860.11,
+        "naoTributaria": 42397874.17,
+        "ajuste": 20736005.42,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 14641034.35,
+        "encargos": 8580077.24,
+        "tributariaPropria": 162178967.73,
+        "porTributo": {
+          "iptu": 16241333.66,
+          "iss": 3378491.58,
+          "itbi": 0,
+          "taxas": 3589548.09,
+          "servicos": 0,
+          "outros": 11738.26
+        },
+        "dividaAtiva": 23221111.59
+      },
+      "2025": {
+        "principal": 19642195.36,
+        "encargos": 2851391.05,
+        "tributariaPropria": 178226784.43,
+        "porTributo": {
+          "iptu": 16026173.23,
+          "iss": 2557819.25,
+          "itbi": 0,
+          "taxas": 3883114.23,
+          "servicos": 0,
+          "outros": 26479.7
+        },
+        "dividaAtiva": 22493586.41
+      }
+    }
+  },
+  {
+    "ibge": 3522505,
+    "nome": "Itapevi",
+    "uf": "SP",
+    "slug": "itapevi-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 522413759.48,
+        "naoTributaria": 69862370.89,
+        "ajuste": 131853338.96,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 512027558.68,
+        "naoTributaria": 98835007.21,
+        "ajuste": 132099698.57,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 544571570.3,
+        "naoTributaria": 107169007.26,
+        "ajuste": 132418436.81,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 10000067.82,
+        "encargos": 5046129.53,
+        "tributariaPropria": 245426712.33,
+        "porTributo": {
+          "iptu": 8991196.8,
+          "iss": 2109385.71,
+          "itbi": 4353.38,
+          "taxas": 2735523.53,
+          "servicos": 14912.21,
+          "outros": 1190825.72
+        },
+        "dividaAtiva": 15046197.35
+      },
+      "2025": {
+        "principal": 17118879.18,
+        "encargos": 5636924.4,
+        "tributariaPropria": 260011262.17,
+        "porTributo": {
+          "iptu": 14861521.03,
+          "iss": 3020691.43,
+          "itbi": 8508.9,
+          "taxas": 3179545.97,
+          "servicos": 29326.52,
+          "outros": 1656209.73
+        },
+        "dividaAtiva": 22755803.58
+      }
+    }
+  },
+  {
+    "ibge": 3522604,
+    "nome": "Itapira",
+    "uf": "SP",
+    "slug": "itapira-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 171427932.03,
+        "naoTributaria": 33584714.08,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 125189978.44,
+        "naoTributaria": 38385523.62,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 153598863.61,
+        "naoTributaria": 49348337.2,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3993825.25,
+        "encargos": 2746269.17,
+        "tributariaPropria": 100677377.35,
+        "porTributo": {
+          "iptu": 2875482.71,
+          "iss": 1149588.35,
+          "itbi": 0,
+          "taxas": 27078.09,
+          "servicos": 1551725.2,
+          "outros": 1136220.07
+        },
+        "dividaAtiva": 6740094.42
+      },
+      "2025": {
+        "principal": 3713310.97,
+        "encargos": 2079860.6,
+        "tributariaPropria": 96156240.43,
+        "porTributo": {
+          "iptu": 2582612.66,
+          "iss": 563122.92,
+          "itbi": 0,
+          "taxas": 65756.98,
+          "servicos": 1780907.99,
+          "outros": 800771.02
+        },
+        "dividaAtiva": 5793171.57
+      }
+    }
+  },
+  {
+    "ibge": 3525102,
+    "nome": "Jardinópolis",
+    "uf": "SP",
+    "slug": "jardinopolis-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 74734870.36,
+        "naoTributaria": 77529733.99,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 85449020.51,
+        "naoTributaria": 90944613.64,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 94919352.87,
+        "naoTributaria": 96075421.44,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3416110.58,
+        "encargos": 1107705.19,
+        "tributariaPropria": 45860149.74,
+        "porTributo": {
+          "iptu": 2076334.08,
+          "iss": 51490.15,
+          "itbi": 0,
+          "taxas": 673222.88,
+          "servicos": 1722535.49,
+          "outros": 233.17
+        },
+        "dividaAtiva": 4523815.77
+      },
+      "2025": {
+        "principal": 3447277.55,
+        "encargos": 1378258.11,
+        "tributariaPropria": 54137474.3,
+        "porTributo": {
+          "iptu": 2514283.21,
+          "iss": 121439.26,
+          "itbi": 0,
+          "taxas": 672421.22,
+          "servicos": 1512916.77,
+          "outros": 4475.2
+        },
+        "dividaAtiva": 4825535.66
+      }
+    }
+  },
+  {
+    "ibge": 3526803,
+    "nome": "Lençóis Paulista",
+    "uf": "SP",
+    "slug": "lencois-paulista-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 120289704.62,
+        "naoTributaria": 79311814.85,
+        "ajuste": 30256414,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 136330294.9,
+        "naoTributaria": 87084648.19,
+        "ajuste": 33065154.12,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 126048192.07,
+        "naoTributaria": 92079761.15,
+        "ajuste": 35832950.11,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 5418125.74,
+        "encargos": 1884008.58,
+        "tributariaPropria": 90976492.51,
+        "porTributo": {
+          "iptu": 2032963.87,
+          "iss": 1658460.39,
+          "itbi": 385.7,
+          "taxas": 880091.68,
+          "servicos": 1604972.86,
+          "outros": 1125259.82
+        },
+        "dividaAtiva": 7302134.32
+      },
+      "2025": {
+        "principal": 5949045.29,
+        "encargos": 1585402.72,
+        "tributariaPropria": 98365536.58,
+        "porTributo": {
+          "iptu": 1758442.81,
+          "iss": 2355775.08,
+          "itbi": 367.52,
+          "taxas": 764916.82,
+          "servicos": 1626829.11,
+          "outros": 1028116.67
+        },
+        "dividaAtiva": 7534448.01
+      }
+    }
+  },
+  {
+    "ibge": 3527207,
+    "nome": "Lorena",
+    "uf": "SP",
+    "slug": "lorena-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 196699707.31,
+        "naoTributaria": 42246690.9,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 212352652.09,
+        "naoTributaria": 44188797.51,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 220813909.83,
+        "naoTributaria": 46603194.35,
+        "ajuste": 8848148.54,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 5284369.4,
+        "encargos": 2476454.66,
+        "tributariaPropria": 90157374.93,
+        "porTributo": {
+          "iptu": 6175094,
+          "iss": 146772.41,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 0,
+          "outros": 1438957.65
+        },
+        "dividaAtiva": 7760824.06
+      },
+      "2025": {
+        "principal": 5649035.46,
+        "encargos": 2348655.99,
+        "tributariaPropria": 98919557.61,
+        "porTributo": {
+          "iptu": 6289481.19,
+          "iss": 159415.77,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 0,
+          "outros": 1548794.49
+        },
+        "dividaAtiva": 7997691.45
+      }
+    }
+  },
+  {
+    "ibge": 3528502,
+    "nome": "Mairiporã",
+    "uf": "SP",
+    "slug": "mairipora-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 560789002.51,
+        "naoTributaria": 42535280.55,
+        "ajuste": 4787568.3,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 617313495.7,
+        "naoTributaria": 47448138.38,
+        "ajuste": 9516960.12,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 676531473.25,
+        "naoTributaria": 53210665.13,
+        "ajuste": 9867503.13,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 18645020.16,
+        "encargos": 6108036.65,
+        "tributariaPropria": 150587929.96,
+        "porTributo": {
+          "iptu": 15487974.05,
+          "iss": 911063.72,
+          "itbi": 0,
+          "taxas": 8019077.22,
+          "servicos": 0,
+          "outros": 334941.82
+        },
+        "dividaAtiva": 24753056.81
+      },
+      "2025": {
+        "principal": 20411846.34,
+        "encargos": 5110579.43,
+        "tributariaPropria": 164489363.92,
+        "porTributo": {
+          "iptu": 16132286,
+          "iss": 1122252.42,
+          "itbi": 0,
+          "taxas": 7924260.55,
+          "servicos": 0,
+          "outros": 343626.8
+        },
+        "dividaAtiva": 25522425.77
+      }
+    }
+  },
+  {
+    "ibge": 3529005,
+    "nome": "Marília",
+    "uf": "SP",
+    "slug": "marilia-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 58387000,
+        "tributaria": 812334937.95,
+        "naoTributaria": 379730587.55,
+        "ajuste": 198342427.46,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 25137750.25,
+        "tributaria": 890852650.55,
+        "naoTributaria": 375350512.48,
+        "ajuste": 231284758.5,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 119468690.46,
+        "tributaria": 865449232.15,
+        "naoTributaria": 399529939.19,
+        "ajuste": 385055243.1,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 44737000.24,
+        "encargos": 8173862.14,
+        "tributariaPropria": 389759503.04,
+        "porTributo": {
+          "iptu": 25974635.75,
+          "iss": 4907056.63,
+          "itbi": 299.22,
+          "taxas": 4122281.47,
+          "servicos": 0,
+          "outros": 17906589.31
+        },
+        "dividaAtiva": 52910862.38
+      },
+      "2025": {
+        "principal": 33657612.89,
+        "encargos": 15039633.96,
+        "tributariaPropria": 412310172.94,
+        "porTributo": {
+          "iptu": 24366791.24,
+          "iss": 5782265.05,
+          "itbi": 0,
+          "taxas": 3584571.8,
+          "servicos": 0,
+          "outros": 14963618.76
+        },
+        "dividaAtiva": 48697246.85
+      }
+    }
+  },
+  {
+    "ibge": 3529401,
+    "nome": "Mauá",
+    "uf": "SP",
+    "slug": "maua-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 2435900990.17,
+        "naoTributaria": 1260839110.06,
+        "ajuste": 188799386,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 2638427828.2,
+        "naoTributaria": 1435970265.08,
+        "ajuste": 281974872.32,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 2928395041.36,
+        "naoTributaria": 1585721984.39,
+        "ajuste": 369122125.76,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 40570178.04,
+        "encargos": 6652012.49,
+        "tributariaPropria": 437840348.96,
+        "porTributo": {
+          "iptu": 25898709.83,
+          "iss": 12764088.8,
+          "itbi": 59452.61,
+          "taxas": 5427650.09,
+          "servicos": 316142.06,
+          "outros": 2756147.14
+        },
+        "dividaAtiva": 47222190.53
+      },
+      "2025": {
+        "principal": 49943807.64,
+        "encargos": 4737600.43,
+        "tributariaPropria": 480576436.21,
+        "porTributo": {
+          "iptu": 35434092.75,
+          "iss": 10907424.34,
+          "itbi": 78658.24,
+          "taxas": 5412701.21,
+          "servicos": 225564.86,
+          "outros": 2622966.67
+        },
+        "dividaAtiva": 54681408.07
+      }
+    }
+  },
+  {
+    "ibge": 3530508,
+    "nome": "Mococa",
+    "uf": "SP",
+    "slug": "mococa-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 168336472.98,
+        "naoTributaria": 10332796.34,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 184561085.71,
+        "naoTributaria": 11976060.4,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 200111992.33,
+        "naoTributaria": 13051516.53,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 6622600.79,
+        "encargos": 1033583.27,
+        "tributariaPropria": 80583489.28,
+        "porTributo": {
+          "iptu": 6292518.6,
+          "iss": 667176.13,
+          "itbi": 2524.47,
+          "taxas": 445469.83,
+          "servicos": 24827.28,
+          "outros": 223667.75
+        },
+        "dividaAtiva": 7656184.06
+      },
+      "2025": {
+        "principal": 6737403.27,
+        "encargos": 1253837.81,
+        "tributariaPropria": 85810884.61,
+        "porTributo": {
+          "iptu": 6745233.42,
+          "iss": 562705.14,
+          "itbi": 0,
+          "taxas": 390563.15,
+          "servicos": 28802.35,
+          "outros": 263937.02
+        },
+        "dividaAtiva": 7991241.08
+      }
+    }
+  },
+  {
+    "ibge": 3530706,
+    "nome": "Mogi Guaçu",
+    "uf": "SP",
+    "slug": "mogi-guacu-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 178120961.19,
+        "naoTributaria": 95822299.29,
+        "ajuste": 14325288.94,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 189689174.9,
+        "naoTributaria": 95379388.79,
+        "ajuste": 14513196.46,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 321251354.02,
+        "naoTributaria": 118362661.91,
+        "ajuste": 30346487.97,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 15961522.01,
+        "encargos": 4246495.45,
+        "tributariaPropria": 152477342.2,
+        "porTributo": {
+          "iptu": 5853985.07,
+          "iss": 2016195.73,
+          "itbi": 5077.76,
+          "taxas": 2361075.39,
+          "servicos": 3484677.11,
+          "outros": 6487006.4
+        },
+        "dividaAtiva": 20208017.46
+      },
+      "2025": {
+        "principal": 19159842.66,
+        "encargos": 5991852.15,
+        "tributariaPropria": 169795620.59,
+        "porTributo": {
+          "iptu": 7937013.95,
+          "iss": 3057040.81,
+          "itbi": 0,
+          "taxas": 3358121.74,
+          "servicos": 3779457.41,
+          "outros": 7020060.9
+        },
+        "dividaAtiva": 25151694.81
+      }
+    }
+  },
+  {
+    "ibge": 3530805,
+    "nome": "Mogi Mirim",
+    "uf": "SP",
+    "slug": "mogi-mirim-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 397665571.69,
+        "naoTributaria": 80323964.72,
+        "ajuste": 74385742.28,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 417110261.55,
+        "naoTributaria": 89728799.78,
+        "ajuste": 69168352.3,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 454838257.47,
+        "naoTributaria": 92882701.91,
+        "ajuste": 67664411.92,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 21176280.29,
+        "encargos": 6972307.46,
+        "tributariaPropria": 184876625.62,
+        "porTributo": {
+          "iptu": 10221439.03,
+          "iss": 2533741.04,
+          "itbi": 43266.87,
+          "taxas": 4637780.19,
+          "servicos": 8797153.45,
+          "outros": 1915207.17
+        },
+        "dividaAtiva": 28148587.75
+      },
+      "2025": {
+        "principal": 19612998.86,
+        "encargos": 4360485.5,
+        "tributariaPropria": 198220492.34,
+        "porTributo": {
+          "iptu": 9627642.31,
+          "iss": 2048723.11,
+          "itbi": 25622.02,
+          "taxas": 3609859.24,
+          "servicos": 6888198.86,
+          "outros": 1773438.82
+        },
+        "dividaAtiva": 23973484.36
+      }
+    }
+  },
+  {
+    "ibge": 3531100,
+    "nome": "Mongaguá",
+    "uf": "SP",
+    "slug": "mongagua-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 2288996246.18,
+        "naoTributaria": 179748210.4,
+        "ajuste": 759066278.19,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 2513674830.7,
+        "naoTributaria": 214405681.18,
+        "ajuste": 800120078.38,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 2535698524.13,
+        "naoTributaria": 216729295.91,
+        "ajuste": 800120078.38,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 23640591.93,
+        "encargos": 5041388.89,
+        "tributariaPropria": 156720703.85,
+        "porTributo": {
+          "iptu": 19425817.43,
+          "iss": 707378.82,
+          "itbi": 16256.03,
+          "taxas": 5429959.66,
+          "servicos": 0,
+          "outros": 3102568.88
+        },
+        "dividaAtiva": 28681980.82
+      },
+      "2025": {
+        "principal": 19947800.08,
+        "encargos": 4599010.74,
+        "tributariaPropria": 163307292.1,
+        "porTributo": {
+          "iptu": 16664718.86,
+          "iss": 459862.29,
+          "itbi": 7204.33,
+          "taxas": 4750810.74,
+          "servicos": 0,
+          "outros": 2664214.6
+        },
+        "dividaAtiva": 24546810.82
+      }
+    }
+  },
+  {
+    "ibge": 3531803,
+    "nome": "Monte Mor",
+    "uf": "SP",
+    "slug": "monte-mor-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 70868641.93,
+        "naoTributaria": 73160330.96,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 70585608.45,
+        "naoTributaria": 78436046.05,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 66261590.02,
+        "naoTributaria": 89763175.58,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3858891.63,
+        "encargos": 2696597.85,
+        "tributariaPropria": 81679584.42,
+        "porTributo": {
+          "iptu": 5126513.18,
+          "iss": 397045.44,
+          "itbi": 79387.8,
+          "taxas": 910150.47,
+          "servicos": 6076.7,
+          "outros": 36315.89
+        },
+        "dividaAtiva": 6555489.48
+      },
+      "2025": {
+        "principal": 5517571.67,
+        "encargos": 2797330.09,
+        "tributariaPropria": 89292823.65,
+        "porTributo": {
+          "iptu": 6943236.88,
+          "iss": 325605.15,
+          "itbi": 0,
+          "taxas": 1005362.65,
+          "servicos": 2426.39,
+          "outros": 38270.69
+        },
+        "dividaAtiva": 8314901.76
+      }
+    }
+  },
+  {
+    "ibge": 3533908,
+    "nome": "Olímpia",
+    "uf": "SP",
+    "slug": "olimpia-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 82574501.85,
+        "tributaria": 65768586.47,
+        "naoTributaria": 11434184.37,
+        "ajuste": 6157802.21,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 97453876.66,
+        "tributaria": 66522209.97,
+        "naoTributaria": 12642429.73,
+        "ajuste": 15658182.7,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 34220837.96,
+        "tributaria": 69589459.38,
+        "naoTributaria": 14024633.94,
+        "ajuste": 4216992.61,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 6965648.99,
+        "encargos": 1653576.42,
+        "tributariaPropria": 109365923.07,
+        "porTributo": {
+          "iptu": 3795133.35,
+          "iss": 1432343.11,
+          "itbi": 0,
+          "taxas": 2008932.37,
+          "servicos": 949231.72,
+          "outros": 433584.86
+        },
+        "dividaAtiva": 8619225.41
+      },
+      "2025": {
+        "principal": 10790246.2,
+        "encargos": 2219712.91,
+        "tributariaPropria": 128420341.65,
+        "porTributo": {
+          "iptu": 7913725.71,
+          "iss": 1547782.6,
+          "itbi": 0,
+          "taxas": 2775931.64,
+          "servicos": 254865.98,
+          "outros": 517653.18
+        },
+        "dividaAtiva": 13009959.11
+      }
+    }
+  },
+  {
+    "ibge": 3535507,
+    "nome": "Paraguaçu Paulista",
+    "uf": "SP",
+    "slug": "paraguacu-paulista-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 102839189.5,
+        "naoTributaria": 41769618.88,
+        "ajuste": 37950125.47,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 122221121.73,
+        "naoTributaria": 45857124.31,
+        "ajuste": 37950125.47,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 131172669.43,
+        "naoTributaria": 50657138.18,
+        "ajuste": 37950125.47,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 2015599.11,
+        "encargos": 1845948.99,
+        "tributariaPropria": 42607572.14,
+        "porTributo": {
+          "iptu": 1909426.02,
+          "iss": 419518.56,
+          "itbi": 0,
+          "taxas": 1532603.52,
+          "servicos": 0,
+          "outros": 0
+        },
+        "dividaAtiva": 3861548.1
+      },
+      "2025": {
+        "principal": 3989499.12,
+        "encargos": 1073913.22,
+        "tributariaPropria": 52147220.16,
+        "porTributo": {
+          "iptu": 2953676.45,
+          "iss": 189749.3,
+          "itbi": 0,
+          "taxas": 1919986.59,
+          "servicos": 0,
+          "outros": 0
+        },
+        "dividaAtiva": 5063412.34
+      }
+    }
+  },
+  {
+    "ibge": 3536505,
+    "nome": "Paulínia",
+    "uf": "SP",
+    "slug": "paulinia-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 247535976.26,
+        "naoTributaria": 73975149.27,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 255283448.27,
+        "naoTributaria": 80763820.41,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 267579617.77,
+        "naoTributaria": 80051215.01,
+        "ajuste": 95987469.13,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 9744726.22,
+        "encargos": 2041759.09,
+        "tributariaPropria": 608952769.28,
+        "porTributo": {
+          "iptu": 2081277.21,
+          "iss": 5317710.15,
+          "itbi": 0,
+          "taxas": 1447851.43,
+          "servicos": 24.93,
+          "outros": 2939621.59
+        },
+        "dividaAtiva": 11786485.31
+      },
+      "2025": {
+        "principal": 13205108.02,
+        "encargos": 2386298.73,
+        "tributariaPropria": 655034520.25,
+        "porTributo": {
+          "iptu": 3998529.74,
+          "iss": 7146581.23,
+          "itbi": 9898.85,
+          "taxas": 1376080.22,
+          "servicos": 3248.93,
+          "outros": 3057067.78
+        },
+        "dividaAtiva": 15591406.75
+      }
+    }
+  },
+  {
+    "ibge": 3537107,
+    "nome": "Pedreira",
+    "uf": "SP",
+    "slug": "pedreira-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 102908525.83,
+        "naoTributaria": 17348213.24,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 116084814.57,
+        "naoTributaria": 19428321.98,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 128265914.9,
+        "naoTributaria": 18404933.25,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 4622633.58,
+        "encargos": 2275606.5,
+        "tributariaPropria": 52738993.23,
+        "porTributo": {
+          "iptu": 3392363.63,
+          "iss": 362498.31,
+          "itbi": 0,
+          "taxas": 1064648.06,
+          "servicos": 1832479.6,
+          "outros": 246250.48
+        },
+        "dividaAtiva": 6898240.08
+      },
+      "2025": {
+        "principal": 4930241.39,
+        "encargos": 1843322.02,
+        "tributariaPropria": 63190220.06,
+        "porTributo": {
+          "iptu": 3674325.35,
+          "iss": 270327.46,
+          "itbi": 0,
+          "taxas": 953933.1,
+          "servicos": 1763516.93,
+          "outros": 111460.57
+        },
+        "dividaAtiva": 6773563.41
+      }
+    }
+  },
+  {
+    "ibge": 3537602,
+    "nome": "Peruíbe",
+    "uf": "SP",
+    "slug": "peruibe-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 665218173.68,
+        "naoTributaria": 51585292.34,
+        "ajuste": 94706610.76,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 763168608.16,
+        "naoTributaria": 59070058.9,
+        "ajuste": 108572464.34,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 835552089.74,
+        "naoTributaria": 66729094.41,
+        "ajuste": 33037953.36,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 18449072.55,
+        "encargos": 6345678.84,
+        "tributariaPropria": 185158361.81,
+        "porTributo": {
+          "iptu": 16754377.86,
+          "iss": 266698.35,
+          "itbi": 0,
+          "taxas": 6378185.83,
+          "servicos": 267.41,
+          "outros": 1395221.94
+        },
+        "dividaAtiva": 24794751.39
+      },
+      "2025": {
+        "principal": 23789113.53,
+        "encargos": 6914756.71,
+        "tributariaPropria": 201269168.34,
+        "porTributo": {
+          "iptu": 21164176.89,
+          "iss": 313408.4,
+          "itbi": 250.28,
+          "taxas": 7839462.44,
+          "servicos": 0,
+          "outros": 1386572.23
+        },
+        "dividaAtiva": 30703870.24
+      }
+    }
+  },
+  {
+    "ibge": 3538709,
+    "nome": "Piracicaba",
+    "uf": "SP",
+    "slug": "piracicaba-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 2748048070.92,
+        "naoTributaria": 175395342.57,
+        "ajuste": 155904887.81,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 2973375121.36,
+        "naoTributaria": 232759867.7,
+        "ajuste": 170738826.48,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 3230324458.75,
+        "naoTributaria": 286774858.68,
+        "ajuste": 224104838.97,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 50922500.26,
+        "encargos": 122804.15,
+        "tributariaPropria": 923006371.86,
+        "porTributo": {
+          "iptu": 15958598.73,
+          "iss": 3869747.34,
+          "itbi": 66394.97,
+          "taxas": 8507381.48,
+          "servicos": 1168302.67,
+          "outros": 21474879.22
+        },
+        "dividaAtiva": 51045304.41
+      },
+      "2025": {
+        "principal": 61020331.16,
+        "encargos": 168711.27,
+        "tributariaPropria": 956473268.86,
+        "porTributo": {
+          "iptu": 14561561.84,
+          "iss": 5035551.45,
+          "itbi": 108854.95,
+          "taxas": 10182998.96,
+          "servicos": 1365233.69,
+          "outros": 29934841.54
+        },
+        "dividaAtiva": 61189042.43
+      }
+    }
+  },
+  {
+    "ibge": 3539301,
+    "nome": "Pirassununga",
+    "uf": "SP",
+    "slug": "pirassununga-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 2975292.72,
+        "tributaria": 176885035.86,
+        "naoTributaria": 26775405.08,
+        "ajuste": 464136.01,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 4149267.33,
+        "tributaria": 204849056.09,
+        "naoTributaria": 27738768.94,
+        "ajuste": 631579.09,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 2933509.89,
+        "tributaria": 223450601.55,
+        "naoTributaria": 39666868.16,
+        "ajuste": 146063791.69,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 8964753.58,
+        "encargos": 1968611.99,
+        "tributariaPropria": 94519206.22,
+        "porTributo": {
+          "iptu": 3933905.24,
+          "iss": 2432642.86,
+          "itbi": 13343.61,
+          "taxas": 1296704.77,
+          "servicos": 3133948.38,
+          "outros": 122820.71
+        },
+        "dividaAtiva": 10933365.57
+      },
+      "2025": {
+        "principal": 10806246.25,
+        "encargos": 2058717.65,
+        "tributariaPropria": 95165458.53,
+        "porTributo": {
+          "iptu": 4013933.24,
+          "iss": 3761768.48,
+          "itbi": 23570.15,
+          "taxas": 1445514.44,
+          "servicos": 3396473.39,
+          "outros": 223704.2
+        },
+        "dividaAtiva": 12864963.9
+      }
+    }
+  },
+  {
+    "ibge": 3539806,
+    "nome": "Poá",
+    "uf": "SP",
+    "slug": "poa-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 377570627.08,
+        "naoTributaria": 13159544.49,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 318039880.44,
+        "naoTributaria": 9285206.53,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 332409563.48,
+        "naoTributaria": 9833762.62,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 11624647.39,
+        "encargos": 3581128.42,
+        "tributariaPropria": 125242291.39,
+        "porTributo": {
+          "iptu": 7632466.52,
+          "iss": 2199470.72,
+          "itbi": 0,
+          "taxas": 5160021.57,
+          "servicos": 0,
+          "outros": 213817
+        },
+        "dividaAtiva": 15205775.81
+      },
+      "2025": {
+        "principal": 11283890.85,
+        "encargos": 3363035.74,
+        "tributariaPropria": 138454778.72,
+        "porTributo": {
+          "iptu": 7003229.75,
+          "iss": 2080445.28,
+          "itbi": 0,
+          "taxas": 5165589.51,
+          "servicos": 0,
+          "outros": 397662.05
+        },
+        "dividaAtiva": 14646926.59
+      }
+    }
+  },
+  {
+    "ibge": 3541000,
+    "nome": "Praia Grande",
+    "uf": "SP",
+    "slug": "praia-grande-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 3710746844.93,
+        "naoTributaria": 209442984.06,
+        "ajuste": 396327946.53,
+        "outrosCreditos": 1706889.95
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 3840234013.82,
+        "naoTributaria": 229983985.03,
+        "ajuste": 396327946.53,
+        "outrosCreditos": 1706889.95
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 4063138567.92,
+        "naoTributaria": 250295929.43,
+        "ajuste": 469462911.93,
+        "outrosCreditos": 1706889.95
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 122294430.88,
+        "encargos": 33016804.14,
+        "tributariaPropria": 1135800501.95,
+        "porTributo": {
+          "iptu": 118754960.29,
+          "iss": 4758808.47,
+          "itbi": 349329.15,
+          "taxas": 26636443.47,
+          "servicos": 23302.3,
+          "outros": 4788391.34
+        },
+        "dividaAtiva": 155311235.02
+      },
+      "2025": {
+        "principal": 135630497.71,
+        "encargos": 28997113.77,
+        "tributariaPropria": 1237818321.05,
+        "porTributo": {
+          "iptu": 127807394.73,
+          "iss": 3615365.14,
+          "itbi": 348836.87,
+          "taxas": 27954199.19,
+          "servicos": 14560.49,
+          "outros": 4887255.06
+        },
+        "dividaAtiva": 164627611.48
+      }
+    }
+  },
+  {
+    "ibge": 3541406,
+    "nome": "Presidente Prudente",
+    "uf": "SP",
+    "slug": "presidente-prudente-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 52094532.12,
+        "tributaria": 1955172718.66,
+        "naoTributaria": 13376911.86,
+        "ajuste": 231645736.31,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 59919200.61,
+        "tributaria": 1227571669.86,
+        "naoTributaria": 20102401.74,
+        "ajuste": 267636854.69,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 63289065.47,
+        "tributaria": 1366153465.79,
+        "naoTributaria": 38328478.55,
+        "ajuste": 313162732.02,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 24831904.78,
+        "encargos": 7808731.73,
+        "tributariaPropria": 374323540.88,
+        "porTributo": {
+          "iptu": 12167707.32,
+          "iss": 6464927.59,
+          "itbi": 387842.71,
+          "taxas": 13120653,
+          "servicos": 0,
+          "outros": 499505.89
+        },
+        "dividaAtiva": 32640636.51
+      },
+      "2025": {
+        "principal": 15683633.35,
+        "encargos": 15017943.94,
+        "tributariaPropria": 392926953.63,
+        "porTributo": {
+          "iptu": 9211018.9,
+          "iss": 11355487.6,
+          "itbi": 63574.83,
+          "taxas": 9546386.34,
+          "servicos": 0,
+          "outros": 525109.62
+        },
+        "dividaAtiva": 30701577.29
+      }
+    }
+  },
+  {
+    "ibge": 3543907,
+    "nome": "Rio Claro",
+    "uf": "SP",
+    "slug": "rio-claro-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 801500040.45,
+        "naoTributaria": 332484521.34,
+        "ajuste": 47786066.73,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 866927739.26,
+        "naoTributaria": 375195951.1,
+        "ajuste": 54524958.45,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 923318087.65,
+        "naoTributaria": 388115857.18,
+        "ajuste": 54544059.42,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 45702123.44,
+        "encargos": 8095297.82,
+        "tributariaPropria": 313033061.9,
+        "porTributo": {
+          "iptu": 24158220.62,
+          "iss": 2883094.36,
+          "itbi": 73903.95,
+          "taxas": 1980181.76,
+          "servicos": 8026032.97,
+          "outros": 16675987.6
+        },
+        "dividaAtiva": 53797421.26
+      },
+      "2025": {
+        "principal": 47396567.81,
+        "encargos": 7507944.04,
+        "tributariaPropria": 335895361.86,
+        "porTributo": {
+          "iptu": 22635857.33,
+          "iss": 3900738.96,
+          "itbi": 50016.22,
+          "taxas": 1495575.05,
+          "servicos": 8499116.31,
+          "outros": 18323207.98
+        },
+        "dividaAtiva": 54904511.85
+      }
+    }
+  },
+  {
+    "ibge": 3546702,
+    "nome": "Santa Gertrudes",
+    "uf": "SP",
+    "slug": "santa-gertrudes-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 53356538.14,
+        "naoTributaria": 5136579.07,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 58391356.78,
+        "naoTributaria": 5468273.41,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 62023107.56,
+        "naoTributaria": 5486737.81,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 1013891.38,
+        "encargos": 507029.54,
+        "tributariaPropria": 37397288.06,
+        "porTributo": {
+          "iptu": 1052828.32,
+          "iss": 55847.56,
+          "itbi": 0,
+          "taxas": 352465.89,
+          "servicos": 59779.15,
+          "outros": 0
+        },
+        "dividaAtiva": 1520920.92
+      },
+      "2025": {
+        "principal": 1953156.72,
+        "encargos": 496448.03,
+        "tributariaPropria": 44622989.74,
+        "porTributo": {
+          "iptu": 1700410.74,
+          "iss": 67477.51,
+          "itbi": 0,
+          "taxas": 500859.46,
+          "servicos": 180598.69,
+          "outros": 258.35
+        },
+        "dividaAtiva": 2449604.75
+      }
+    }
+  },
+  {
+    "ibge": 3548807,
+    "nome": "São Caetano do Sul",
+    "uf": "SP",
+    "slug": "sao-caetano-do-sul-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 1029400664.96,
+        "naoTributaria": 518417159.72,
+        "ajuste": 46798528.25,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1118094155.69,
+        "naoTributaria": 538939872.17,
+        "ajuste": 47730933.12,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 231781.6,
+        "tributaria": 1255878286.37,
+        "naoTributaria": 585041702.24,
+        "ajuste": 48076433.12,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 48764617.66,
+        "encargos": 16904911.42,
+        "tributariaPropria": 858032871.57,
+        "porTributo": {
+          "iptu": 20717413.05,
+          "iss": 17159199.57,
+          "itbi": 0,
+          "taxas": 533.95,
+          "servicos": 19294002.96,
+          "outros": 8498379.55
+        },
+        "dividaAtiva": 65669529.08
+      },
+      "2025": {
+        "principal": 48035572.24,
+        "encargos": 18876066.42,
+        "tributariaPropria": 934119305.78,
+        "porTributo": {
+          "iptu": 23809640.23,
+          "iss": 15852115.11,
+          "itbi": 0,
+          "taxas": 227.78,
+          "servicos": 16267146.83,
+          "outros": 10982508.71
+        },
+        "dividaAtiva": 66911638.66
+      }
+    }
+  },
+  {
+    "ibge": 3548906,
+    "nome": "São Carlos",
+    "uf": "SP",
+    "slug": "sao-carlos-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 671786474.8,
+        "naoTributaria": 269211396.5,
+        "ajuste": 13719815.91,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 626896110.15,
+        "naoTributaria": 259312501.3,
+        "ajuste": 15379385.47,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 692213924.13,
+        "naoTributaria": 313632960.93,
+        "ajuste": 17641803.63,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 36600444.95,
+        "encargos": 6958272.26,
+        "tributariaPropria": 496492503.1,
+        "porTributo": {
+          "iptu": 25540687.46,
+          "iss": 7942644.56,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 9931711.64,
+          "outros": 143673.55
+        },
+        "dividaAtiva": 43558717.21
+      },
+      "2025": {
+        "principal": 35721156.29,
+        "encargos": 7553487.91,
+        "tributariaPropria": 556248754.46,
+        "porTributo": {
+          "iptu": 28057762.86,
+          "iss": 5024182.01,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 10116590,
+          "outros": 76109.33
+        },
+        "dividaAtiva": 43274644.2
+      }
+    }
+  },
+  {
+    "ibge": 3549409,
+    "nome": "São Joaquim da Barra",
+    "uf": "SP",
+    "slug": "sao-joaquim-da-barra-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 88958218.58,
+        "naoTributaria": 68815903.71,
+        "ajuste": 43638829.44,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 97736675.54,
+        "naoTributaria": 79579391.57,
+        "ajuste": 42501611.23,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 107648360.36,
+        "naoTributaria": 90261610.93,
+        "ajuste": 42501611.23,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3238674.35,
+        "encargos": 2267773.41,
+        "tributariaPropria": 49879806.23,
+        "porTributo": {
+          "iptu": 3145849.76,
+          "iss": 167737.38,
+          "itbi": 0,
+          "taxas": 162353.82,
+          "servicos": 2005551.38,
+          "outros": 24955.42
+        },
+        "dividaAtiva": 5506447.76
+      },
+      "2025": {
+        "principal": 2770592.53,
+        "encargos": 2473268.49,
+        "tributariaPropria": 54334976.73,
+        "porTributo": {
+          "iptu": 3095779.82,
+          "iss": 147629.61,
+          "itbi": 0,
+          "taxas": 154669.72,
+          "servicos": 1806134.36,
+          "outros": 39647.51
+        },
+        "dividaAtiva": 5243861.02
+      }
+    }
+  },
+  {
+    "ibge": 3551009,
+    "nome": "São Vicente",
+    "uf": "SP",
+    "slug": "sao-vicente-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 44444.91,
+        "tributaria": 3742739961.08,
+        "naoTributaria": 2526213.57,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 837796.26,
+        "tributaria": 3671835615.17,
+        "naoTributaria": 2526213.57,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 28400232.94,
+        "tributaria": 3977423855.33,
+        "naoTributaria": 2526213.57,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 81879000.29,
+        "encargos": 6365208.24,
+        "tributariaPropria": 569583143.2,
+        "porTributo": {
+          "iptu": 63948298.5,
+          "iss": 3480196.99,
+          "itbi": 0,
+          "taxas": 20693163.75,
+          "servicos": 0,
+          "outros": 122549.29
+        },
+        "dividaAtiva": 88244208.53
+      },
+      "2025": {
+        "principal": 79164251.22,
+        "encargos": 7253708.52,
+        "tributariaPropria": 655394773.43,
+        "porTributo": {
+          "iptu": 57414111.65,
+          "iss": 7053241.45,
+          "itbi": 0,
+          "taxas": 21793771.54,
+          "servicos": 0,
+          "outros": 156835.1
+        },
+        "dividaAtiva": 86417959.74
+      }
+    }
+  },
+  {
+    "ibge": 3551603,
+    "nome": "Serra Negra",
+    "uf": "SP",
+    "slug": "serra-negra-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 156872527.87,
+        "naoTributaria": 12491109.41,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 163665199.82,
+        "naoTributaria": 12915969.33,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 165962449.55,
+        "naoTributaria": 14464579.12,
+        "ajuste": 1200000,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 3887772.84,
+        "encargos": 2604853.01,
+        "tributariaPropria": 56095345.13,
+        "porTributo": {
+          "iptu": 4743862.69,
+          "iss": 308530.24,
+          "itbi": 65011.66,
+          "taxas": 698548.89,
+          "servicos": 8092.56,
+          "outros": 668579.81
+        },
+        "dividaAtiva": 6492625.85
+      },
+      "2025": {
+        "principal": 4190309.22,
+        "encargos": 2606944.45,
+        "tributariaPropria": 67792327.89,
+        "porTributo": {
+          "iptu": 5053261.55,
+          "iss": 344472.48,
+          "itbi": 31800,
+          "taxas": 764913.63,
+          "servicos": 4913.53,
+          "outros": 597892.48
+        },
+        "dividaAtiva": 6797253.67
+      }
+    }
+  },
+  {
+    "ibge": 3551504,
+    "nome": "Serrana",
+    "uf": "SP",
+    "slug": "serrana-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 2869.17,
+        "tributaria": 110188584.52,
+        "naoTributaria": 18183320.25,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 2753.8,
+        "tributaria": 115056805.5,
+        "naoTributaria": 16508406.9,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 124990650.36,
+        "naoTributaria": 16211276.99,
+        "ajuste": 136888173.27,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 2374635.7,
+        "encargos": 1768628.54,
+        "tributariaPropria": 33619623.25,
+        "porTributo": {
+          "iptu": 2760712.5,
+          "iss": 181960.53,
+          "itbi": 0,
+          "taxas": 617027.78,
+          "servicos": 566615.77,
+          "outros": 16947.66
+        },
+        "dividaAtiva": 4143264.24
+      },
+      "2025": {
+        "principal": 2626357.71,
+        "encargos": 1309055.13,
+        "tributariaPropria": 37503058.51,
+        "porTributo": {
+          "iptu": 2435914.22,
+          "iss": 391209.21,
+          "itbi": 0,
+          "taxas": 660853.68,
+          "servicos": 428394.95,
+          "outros": 19040.78
+        },
+        "dividaAtiva": 3935412.84
+      }
+    }
+  },
+  {
+    "ibge": 3552106,
+    "nome": "Socorro",
+    "uf": "SP",
+    "slug": "socorro-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 33411454.74,
+        "naoTributaria": 21167865,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 35307765.22,
+        "naoTributaria": 23452778.93,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 49260057.46,
+        "naoTributaria": 22769175.68,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 889435.89,
+        "encargos": 402297.31,
+        "tributariaPropria": 48258788.84,
+        "porTributo": {
+          "iptu": 601943.1,
+          "iss": 342251.22,
+          "itbi": 0,
+          "taxas": 83556.49,
+          "servicos": 0,
+          "outros": 263982.39
+        },
+        "dividaAtiva": 1291733.2
+      },
+      "2025": {
+        "principal": 2990438.53,
+        "encargos": 743942.49,
+        "tributariaPropria": 53169001.9,
+        "porTributo": {
+          "iptu": 2776880.96,
+          "iss": 421011.85,
+          "itbi": 0,
+          "taxas": 283909.65,
+          "servicos": 0,
+          "outros": 252578.56
+        },
+        "dividaAtiva": 3734381.02
+      }
+    }
+  },
+  {
+    "ibge": 3552403,
+    "nome": "Sumaré",
+    "uf": "SP",
+    "slug": "sumare-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 567717572.44,
+        "naoTributaria": 174261939.02,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 645085508.19,
+        "naoTributaria": 186385528.58,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 692148328.37,
+        "naoTributaria": 213130576.65,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 17516425.07,
+        "encargos": 6206315.21,
+        "tributariaPropria": 372578203.48,
+        "porTributo": {
+          "iptu": 18156580.89,
+          "iss": 1500369.84,
+          "itbi": 0,
+          "taxas": 3113492.1,
+          "servicos": 56749.03,
+          "outros": 895548.42
+        },
+        "dividaAtiva": 23722740.28
+      },
+      "2025": {
+        "principal": 28810312.22,
+        "encargos": 4406083.91,
+        "tributariaPropria": 419734509.26,
+        "porTributo": {
+          "iptu": 26059582.84,
+          "iss": 2017927.03,
+          "itbi": 73023.16,
+          "taxas": 3699290.18,
+          "servicos": 169280.94,
+          "outros": 1197291.98
+        },
+        "dividaAtiva": 33216396.13
+      }
+    }
+  },
+  {
+    "ibge": 3552502,
+    "nome": "Suzano",
+    "uf": "SP",
+    "slug": "suzano-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 1194779468.5,
+        "naoTributaria": 170596267.24,
+        "ajuste": 146814.63,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1326088855.06,
+        "naoTributaria": 209014666.33,
+        "ajuste": 146814.63,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 1504375741.83,
+        "naoTributaria": 226219111.49,
+        "ajuste": 146814.63,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 19694294.15,
+        "encargos": 6598232.38,
+        "tributariaPropria": 350120455.7,
+        "porTributo": {
+          "iptu": 22304026.89,
+          "iss": 1554887.24,
+          "itbi": 0,
+          "taxas": 720213.57,
+          "servicos": 0,
+          "outros": 1713398.83
+        },
+        "dividaAtiva": 26292526.53
+      },
+      "2025": {
+        "principal": 20626214.8,
+        "encargos": 3905604.89,
+        "tributariaPropria": 381123307.7,
+        "porTributo": {
+          "iptu": 18867150.96,
+          "iss": 1839484.82,
+          "itbi": 0,
+          "taxas": 629654.72,
+          "servicos": 0,
+          "outros": 3195529.19
+        },
+        "dividaAtiva": 24531819.69
+      }
+    }
+  },
+  {
+    "ibge": 3552809,
+    "nome": "Taboão da Serra",
+    "uf": "SP",
+    "slug": "taboao-da-serra-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 1168465844.3,
+        "naoTributaria": 141125768.81,
+        "ajuste": 96562990.51,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1166468656.59,
+        "naoTributaria": 144547106.78,
+        "ajuste": 100358253.69,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 1166407898.38,
+        "naoTributaria": 148199030.57,
+        "ajuste": 107092294.37,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 26687565.34,
+        "encargos": 9819836.39,
+        "tributariaPropria": 354064250.82,
+        "porTributo": {
+          "iptu": 22083234.06,
+          "iss": 3603802.69,
+          "itbi": 1184.43,
+          "taxas": 10533266.75,
+          "servicos": 0,
+          "outros": 285913.8
+        },
+        "dividaAtiva": 36507401.73
+      },
+      "2025": {
+        "principal": 62253239.41,
+        "encargos": 15517124.56,
+        "tributariaPropria": 424063890.82,
+        "porTributo": {
+          "iptu": 37236677.23,
+          "iss": 4098060.46,
+          "itbi": 4397.11,
+          "taxas": 11687667.17,
+          "servicos": 0,
+          "outros": 24743562
+        },
+        "dividaAtiva": 77770363.97
+      }
+    }
+  },
+  {
+    "ibge": 3554102,
+    "nome": "Taubaté",
+    "uf": "SP",
+    "slug": "taubate-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 726982763.54,
+        "naoTributaria": 278160593.11,
+        "ajuste": 19491586.02,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 687495529.99,
+        "naoTributaria": 281827552.52,
+        "ajuste": 27773880.53,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 654461694.36,
+        "naoTributaria": 334982166.71,
+        "ajuste": 35713286.25,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 40812219.87,
+        "encargos": 16936570.98,
+        "tributariaPropria": 484685729.41,
+        "porTributo": {
+          "iptu": 25973381.99,
+          "iss": 5219992.99,
+          "itbi": 43309.32,
+          "taxas": 4215504.74,
+          "servicos": 21452789.59,
+          "outros": 843812.22
+        },
+        "dividaAtiva": 57748790.85
+      },
+      "2025": {
+        "principal": 41393206.59,
+        "encargos": 14230263.54,
+        "tributariaPropria": 506862420.9,
+        "porTributo": {
+          "iptu": 22680963.73,
+          "iss": 4755086.98,
+          "itbi": 34128.33,
+          "taxas": 5180483.6,
+          "servicos": 21202520.45,
+          "outros": 1770287.04
+        },
+        "dividaAtiva": 55623470.13
+      }
+    }
+  },
+  {
+    "ibge": 3554300,
+    "nome": "Teodoro Sampaio",
+    "uf": "SP",
+    "slug": "teodoro-sampaio-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 175291.73,
+        "tributaria": 54863777.21,
+        "naoTributaria": 1019496.13,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 4850.3,
+        "tributaria": 60069167.77,
+        "naoTributaria": 1167933.24,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 220977.35,
+        "tributaria": 42514733.91,
+        "naoTributaria": 1294825.24,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 1213182.19,
+        "encargos": 462556.9,
+        "tributariaPropria": 11629767.89,
+        "porTributo": {
+          "iptu": 1128257.91,
+          "iss": 163391.15,
+          "itbi": 0,
+          "taxas": 333930.53,
+          "servicos": 0,
+          "outros": 50159.5
+        },
+        "dividaAtiva": 1675739.09
+      },
+      "2025": {
+        "principal": 1195168.74,
+        "encargos": 350468.15,
+        "tributariaPropria": 14838066.84,
+        "porTributo": {
+          "iptu": 1089858.54,
+          "iss": 119725.75,
+          "itbi": 811.74,
+          "taxas": 289218.75,
+          "servicos": 0,
+          "outros": 46022.11
+        },
+        "dividaAtiva": 1545636.89
+      }
+    }
+  },
+  {
+    "ibge": 3555406,
+    "nome": "Ubatuba",
+    "uf": "SP",
+    "slug": "ubatuba-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 1770608043.91,
+        "naoTributaria": 2774123.54,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 1824122565.19,
+        "naoTributaria": 2557516.27,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 1891113171.63,
+        "naoTributaria": 3079104.53,
+        "ajuste": 0,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 19526295.03,
+        "encargos": 5042175.1,
+        "tributariaPropria": 284948273.99,
+        "porTributo": {
+          "iptu": 17553141.46,
+          "iss": 2195699.87,
+          "itbi": 640893.81,
+          "taxas": 3976982.05,
+          "servicos": 0,
+          "outros": 201752.94
+        },
+        "dividaAtiva": 24568470.13
+      },
+      "2025": {
+        "principal": 33179885.89,
+        "encargos": 8269096.1,
+        "tributariaPropria": 348152729.5,
+        "porTributo": {
+          "iptu": 31651113.62,
+          "iss": 3092575.05,
+          "itbi": 872190.75,
+          "taxas": 5556033.51,
+          "servicos": 0,
+          "outros": 277069.06
+        },
+        "dividaAtiva": 41448981.99
+      }
+    }
+  },
+  {
+    "ibge": 3556701,
+    "nome": "Vinhedo",
+    "uf": "SP",
+    "slug": "vinhedo-sp",
+    "consultadoEm": "2026-12-27",
+    "estoque": {
+      "2023": {
+        "curtoPrazo": 0,
+        "tributaria": 399313788.21,
+        "naoTributaria": 13460282.05,
+        "ajuste": 10646033.27,
+        "outrosCreditos": 0
+      },
+      "2024": {
+        "curtoPrazo": 0,
+        "tributaria": 355658180.58,
+        "naoTributaria": 14774925.13,
+        "ajuste": 3573692.98,
+        "outrosCreditos": 0
+      },
+      "2025": {
+        "curtoPrazo": 0,
+        "tributaria": 355073712.05,
+        "naoTributaria": 61015978.99,
+        "ajuste": 3942748.81,
+        "outrosCreditos": 0
+      }
+    },
+    "receita": {
+      "2024": {
+        "principal": 11583051.47,
+        "encargos": 5780187.31,
+        "tributariaPropria": 250516161.35,
+        "porTributo": {
+          "iptu": 9855572.96,
+          "iss": 1884950.34,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 1746483.18,
+          "outros": 3876232.3
+        },
+        "dividaAtiva": 17363238.78
+      },
+      "2025": {
+        "principal": 14632685.07,
+        "encargos": 9000219.16,
+        "tributariaPropria": 309304219.75,
+        "porTributo": {
+          "iptu": 14340711.6,
+          "iss": 3024620.93,
+          "itbi": 0,
+          "taxas": 0,
+          "servicos": 1811646.96,
+          "outros": 4455924.74
+        },
+        "dividaAtiva": 23632904.23
+      }
+    }
+  }
+]

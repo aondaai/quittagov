@@ -18,6 +18,10 @@ A prévia local usa a porta `4173`. O comando `npm run dev` gera `dist/` e serve
 
 `academy/content.js` reúne os guias publicados. O build gera a página de entrada, uma URL por guia e as entradas correspondentes do sitemap. Ao adicionar um guia, use um slug estável, uma resposta inicial, um exemplo próprio, fontes primárias e links para as leituras relacionadas. [Prévia da Academy](http://127.0.0.1:4173/academy/)
 
+## Municípios
+
+`data/municipios.json` guarda os números de cada município e o build gera a lista, a página com formulário e o relatório. Para incluir ou atualizar um município de qualquer estado, rode `npm run municipios -- <código do IBGE>` em uma máquina com acesso à API do Tesouro. As fontes, as contas e os passos de publicação estão em [docs/diagnostico-por-municipio.md](docs/diagnostico-por-municipio.md).
+
 ## Referências e ativos
 
 - TCESP, *Classificação de créditos da dívida ativa, gestão eficiente da cobrança e securitização*, 1ª ed., outubro de 2026. As páginas 13–15 fundamentam os indicadores e as páginas 36–37 fundamentam as classes e os ajustes iniciais. A matriz de entregáveis está na seção correspondente da home. [Publicação oficial](https://www.tce.sp.gov.br/publicacoes/classificacao-creditos-divida-ativa-gestao-eficiente-cobranca-e-securitizacao)
