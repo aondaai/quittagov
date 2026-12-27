@@ -1,0 +1,298 @@
+.municipios-lista h1 em,
+.relatorio-topo h1 em {
+  color: var(--cedula);
+  font-style: normal;
+}
+
+.municipios-busca {
+  max-width: 26rem;
+  margin-top: 26px;
+}
+
+.municipios-nomes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0 26px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.municipios-nomes a {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--hair);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.municipios-nomes a:hover {
+  color: var(--cedula);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.municipios-nomes span {
+  color: var(--cinza-verde);
+  font: 500 0.78rem/1 var(--font-mono);
+}
+
+.municipios-falta {
+  margin-top: 26px;
+}
+
+.municipio-fonte {
+  margin-top: 18px;
+}
+
+.municipio-isca {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.municipio-falha {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.diagnostico-form button[aria-disabled="true"] {
+  opacity: 0.65;
+}
+
+.relatorio-topo {
+  border-bottom: 1px solid var(--hair);
+}
+
+.relatorio-topo .source-note {
+  margin-top: 14px;
+}
+
+.relatorio-imprimir {
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.relatorio-corpo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(38px, 5vw, 64px) clamp(32px, 5.5vw, 88px);
+  align-items: start;
+  padding-block: clamp(38px, 5vw, 64px);
+}
+
+.relatorio-corpo > section:nth-child(1),
+.relatorio-corpo > section:nth-child(n + 4) {
+  grid-column: 1 / -1;
+}
+
+.relatorio h2 {
+  margin-bottom: 16px;
+  font-size: clamp(1.55rem, 2.9vw, 2.15rem);
+}
+
+.relatorio-corpo section > p {
+  max-width: 50rem;
+}
+
+.relatorio-corpo p + p,
+.relatorio-corpo :is(ul, dl) + p {
+  margin-top: 12px;
+}
+
+.relatorio-corpo .source-note {
+  max-width: 44rem;
+}
+
+.relatorio-lista,
+.relatorio-barras {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.relatorio-lista li {
+  max-width: 50rem;
+  padding-block: 13px;
+  border-top: 1px solid var(--hair);
+  font-size: 1.06rem;
+}
+
+.relatorio-barras {
+  display: grid;
+  gap: 16px;
+}
+
+.relatorio-barras li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 14px;
+  align-items: baseline;
+}
+
+.relatorio-barras strong,
+.relatorio-numeros strong {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.relatorio-barra {
+  display: block;
+  grid-column: 1 / -1;
+}
+
+.relatorio-barra .trilho {
+  fill: var(--hair);
+  opacity: 0.55;
+}
+
+.relatorio-barra.municipio .valor {
+  fill: var(--cedula);
+}
+
+.relatorio-barra.referencia .valor {
+  fill: var(--border-field);
+}
+
+.relatorio-perguntas {
+  display: grid;
+  max-width: 50rem;
+  gap: 14px;
+  margin: 0;
+  padding-left: 1.4em;
+}
+
+.relatorio-numeros {
+  margin: 0;
+}
+
+.relatorio-numeros > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 2px 24px;
+  padding-block: 11px;
+  border-top: 1px solid var(--hair);
+}
+
+.relatorio-numeros dt {
+  font-weight: 500;
+}
+
+.relatorio-numeros dd {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, auto) minmax(0, 1fr);
+  gap: 2px 20px;
+  align-items: baseline;
+  margin: 0;
+}
+
+.relatorio-numeros span {
+  color: var(--cinza-verde);
+  font-size: 0.87rem;
+}
+
+.relatorio-numeros b {
+  margin-right: 4px;
+  color: var(--tinta);
+  font-weight: 600;
+}
+
+.relatorio-numeros b::after {
+  content: ".";
+}
+
+.relatorio-conversa {
+  padding: clamp(24px, 4vw, 44px);
+  border-radius: 13px;
+  background: var(--tinta);
+  color: var(--recibo);
+}
+
+.relatorio-conversa p {
+  max-width: 44rem;
+}
+
+.relatorio-conversa .q-btn {
+  margin-top: 20px;
+}
+
+.relatorio-conversa :focus-visible {
+  outline-color: var(--quitado);
+}
+
+.relatorio-metodo {
+  font-size: 0.93rem;
+}
+
+.relatorio-metodo ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.relatorio-metodo a {
+  color: var(--cedula);
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 800px) {
+  .relatorio-corpo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .relatorio-numeros > div,
+  .relatorio-numeros dd {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .diagnostico-breadcrumb-band,
+  .relatorio-imprimir {
+    display: none;
+  }
+
+  .diagnostico-hero {
+    background: none;
+  }
+
+  .relatorio {
+    font-size: 0.86rem;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .relatorio-corpo {
+    gap: 24px 40px;
+    padding-block: 20px;
+  }
+
+  .relatorio-numeros > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+    padding-block: 6px;
+  }
+
+  .relatorio-numeros dd {
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+  }
+
+  .relatorio li,
+  .relatorio-numeros > div,
+  .relatorio-conversa {
+    break-inside: avoid;
+  }
+
+  .relatorio h2 {
+    break-after: avoid;
+  }
+}
